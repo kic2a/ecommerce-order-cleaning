@@ -1,0 +1,536 @@
+siparis_id,musteri_adi,email,sehir,tarih,urun,kategori,adet,birim_fiyat,odeme_yontemi,durum
+SP-1001,BURAK KAYA,burak.kaya95@gmail.com,istanbul,2026-04-22,Kablosuz Kulaklık,Elektronik,,1006.16,Kredi Kartı,Kargoda
+SP-1002,Emre Demir,,konya,2026-05-16,Roman Kitap,Kitap,1,114.23,Kapıda Ödeme,
+SP-1003,selin şahin,selin.sahin30@gmail.com,bursa,06/07/2026,Powerbank 10000mAh,ELEKTRONİK,1,318.33,Kredi Kartı ,teslim edildi
+SP-1004,mustafa çelik,mustafa.celik5@outlook.com,istanbul,2026-10-18,Kahve Makinesi,Ev,1,1405.11,havale,kargoda
+SP-1005,Deniz Kılıç,,Istanbul,31.02.2026,Roman Kitap,Kitap,1,186.72,Kredi Kartı,Kargoda
+SP-1006,,burak.kaya21yahoo.com,ADANA,15/05/2026,Kahve Makinesi,Ev,3,2627.02,Kapıda Ödeme,iptal
+SP-1007,Emre Demir,,İzmir,31.02.2026,Kahve Makinesi,ev,4,"3093,05 TL",KK,kargoda
+SP-1008,Burak Arslan,burak.arslan70@hotmail.com,Bursa,11/07/2026,Kahve Makinesi,Ev,2,1279.79,Havale/EFT,İade
+SP-1009,ahmet kaya,ahmet.kaya31@outlook.com,Ankara,20.10.2026,Kablosuz Kulaklık,Elektronik,4,621.71,kapida odeme,teslim edildi
+SP-1451,  Emre Öztürk ,emre.ozturk11@outlook.com,BURSA,26-09-26,Yoga Matı,spor,1,225.62,Havale/EFT,Kargoda
+SP-1010,ELIF YILMAZ,elif.yilmaz25@hotmail.com,Ankara,23.05.2026,Powerbank 10000mAh,Elektronik,2,"324,25",Kredi Kartı,teslim edildi
+SP-1011,Ayşe Şahin,ayse.sahin22yahoo.com,Bursa,21.08.2026,Telefon Kılıfı,Aksesuvar,1,137.22,Kredi Kartı ,
+SP-1012,can doğan,can.dogan9@hotmail.com,antalya,21.01.2026,Telefon Kılıfı,Aksesuar,2,70.81,havale,iptal
+SP-1123,  Okan Yılmaz ,okan.yilmaz92@outlook.com,Konya,21/07/2026,Yoga Matı,Spor,1,,kredi karti,kargoda
+SP-1013,mustafa demir,mustafa.demir80@,Ankara ,"March 9, 2026",Yoga Matı,Spor,4,"287,17 TL",Kredi Kartı,TESLİM EDİLDİ
+SP-1014,  Burak Doğan ,burak.dogan14@hotmail.com,Antalya,25/06/2026,Yoga Matı,SPOR,1,₺429.53,Kredi Kartı,Teslim Edildi
+SP-1471,Fatma Arslan,fatma.arslan41@outlook.com,ADANA,16/09/2026,Powerbank 10000mAh,elektronik,3,"436,18 TL",Havale/EFT,
+SP-1015,Ahmet Aydın,,adana,"October 7, 2026",Telefon Kılıfı,AKSESUAR,1,"181,05 TL",Kredi Kartı,iptal
+SP-1427,  Zeynep Aydın ,zeynep.aydin50@gmail.com,ANKARA,03.03.2026,Tost Makinesi,ev,1,-1281.75,Havale/EFT,İade
+SP-1016,Okan Aydın,okan.aydin53@hotmail.com,Ankara ,01.04.2026,laptop çantası,Aksesuar,2,₺625.14,Havale/EFT,İade
+SP-1017,  Ali Demir ,ali.demir59@outlook.com,konya,25/04/2026,Powerbank 10000mAh,elektronik,1,453.02,Kapıda Ödeme,iptal
+SP-1018,AHMET KAYA,ahmet.kaya56@outlook.com,IZMIR,2026-09-19,Yoga Matı ,SPOR,5,N/A,Kapıda Ödeme,İptal
+SP-1019,Selin Aydın,selin.aydin52@outlook.com,ANKARA,2026-07-14,Powerbank 10000mAh,Elektronik,1,587.90,Kapıda Ödeme,Teslim Edildi
+SP-1020,Elif Arslan,elif.arslan95@hotmail.com,İzmir,2026-06-21,Python Eğitim Kitabı,kitap,2,342.15,kredi karti,Teslim Edildi
+SP-1021,  Elif Öztürk ,elif.ozturk84@gmail.com,Konya,24/02/2026,Tost Makinesi,Ev,2,,kredi karti,kargoda
+SP-1022,Elif Demir,elif.demir57@yahoo.com,Antalaya,23/03/2026,Python Eğitim Kitabı,Kitap,5,340.22,kredi karti,iptal
+SP-1023,DENIZ ÇELIK,deniz.celik30@yahoo.com,adana,"August 1, 2026",Laptop Çantası,Aksesuar,1,"399,44",Kredi Kartı,Kargoda
+SP-1024,Merve Kılıç,merve.kilic54@hotmail.com,Izmir,15/01/2026,Roman Kitap,Kitab,4,"132,01",kredi karti,Teslim Edildi
+SP-1025,Burak Öztürk,burak.ozturk59@outlook.com,bursa,04.08.2026,Telefon Kılıfı,Aksesuar,1,"224,70 TL",Kredi Kartı,İade
+SP-1026,EMRE YILMAZ,emre.yilmaz86@gmail.com,ankara,12-05-26,Laptop Çantası,Aksesuar,1,359.65,Kredi Kartı,teslim edildi
+SP-1027,Okan Çelik,,Konya,03/03/2026,Tost Makinesi ,Ev,5,1445.08,kapida odeme,İade
+SP-1028,Merve Arslan,MERVE.ARSLAN20@YAHOO.COM,ANTALYA,"May 19, 2026",Powerbank 10000mAh,Elektronik,1,₺473.41,kredi karti,iptal
+SP-1029,Ali Arslan,ALI.ARSLAN64@OUTLOOK.COM,Ankara ,13/05/2026,Laptop Çantası,AKSESUAR,2,"662,76 TL",Kredi Kartı ,İptal
+SP-1030,Burak Arslan,burak.arslan40@outlook.com,ANTALYA,2026-10-09,Python Eğitim Kitabı,Kitab,1,"370,30",KK,İptal
+SP-1031,Fatma Şahin,fatma.sahin13@hotmail.com,İzmr,08-01-26,Python Eğitim Kitabı ,Kitap,2,"246,36",Kredi Kartı ,iptal
+SP-1032,Ayşe Yılmaz,,İstanbul,,Tost Makinesi,Ev,1,"1012,77",kapida odeme,iptal
+SP-1033,Selin Kılıç,selin.kilic76@yahoo.com,antalya,2026-02-20,Tost Makinesi,Ev,2,948.26,Kredi Kartı,TESLİM EDİLDİ
+SP-1348,elif kaya,elif.kaya17@yahoo.com,İst.,2026-09-27,Telefon Kılıfı,Aksesuar,999,195.21,Kredi Kartı ,kargoda
+SP-1034,,mustafa.arslan59@gmail.com,İzmir,2026-04-12,Tost Makinesi,Ev,1,"1216,90 TL",havale,TESLİM EDİLDİ
+SP-1035,Elif Kaya,,İst.,"June 15, 2026",python eğitim kitabı,Kitap,2,"345,28",KK,Teslim Edildi
+SP-1036,Elif Doğan,elif.dogan63@gmail.com,Bursa,23/02/2026,Python Eğitim Kitabı,Kitap,1,399.86,Kapıda Ödeme,Kargoda
+SP-1037,Ayşe Öztürk,ayse.ozturk7@hotmail.com,Antalaya,2026-08-15,Kahve Makinesi,Ev,1,279733.00,Havale/EFT,kargoda
+SP-1038,Deniz Demir,deniz.demir15@yahoo.com,adana,2026-09-13,Yoga Matı,Spor,,"315,25",kapida odeme,kargoda
+SP-1039,Fatma Kılıç,fatma.kilic54@outlook.com,Antalaya,02/01/2026,Kahve Makinesi,EV,0,2616.47,kapida odeme,TESLİM EDİLDİ
+SP-1040,Elif Aydın,elif.aydin53@gmail.com,Bursa,"July 15, 2026",Laptop Çantası ,aksesuar,1,789.43,Kredi Kartı ,İade
+SP-1041,Ahmet Demir,ahmet.demir34@outlook.com,Bursa,18/06/2026,Roman Kitap,Kitap,0,183.22,havale,kargoda
+SP-1042,FATMA KAYA,fatma.kaya22@outlook.com,istanbul,2026-01-29,Roman Kitap,KİTAP,3,"197,18",kapida odeme,TESLİM EDİLDİ
+SP-1043,  Selin Şahin ,selin.sahin33@gmail.com,BURSA,07/10/2026,Python Eğitim Kitabı,Kitab,1,399.08,kapida odeme,Kargoda
+SP-1044,Merve Arslan,merve.arslan38@gmail.com,adana,05.01.2026,Powerbank 10000mAh,Elektronik,2,394.88,Kapıda Ödeme,kargoda
+SP-1045,Fatma Şahin,fatma.sahin18@gmail.com,Adana,2026-08-14,Tost Makinesi,EV,3,"975,69 TL",Kapıda Ödeme,Kargoda
+SP-1046,Can Doğan,can.dogan38@outlook.com,BURSA,2026-03-14,Yoga Matı,Spor,1,399.14,havale,Kargoda
+SP-1047,Can Kaya,,Ankara ,2026-10-15,Python Eğitim Kitabı,kitap,2,268.46,Kredi Kartı,iptal
+SP-1048,Ali Arslan,ali.arslan86@yahoo.com,Adana,01.08.2026,Powerbank 10000mAh,Elektronik,,338.88,Kredi Kartı ,iptal
+SP-1049,Fatma Aydın,fatma.aydin8@yahoo.com,istanbul,31.02.2026,Powerbank 10000mAh,elektronik,1,692.37,Havale/EFT,İade
+SP-1050,selin şahin,selin.sahin19@hotmail.com,konya,2026-01-14,Laptop Çantası,AKSESUAR,1,"430,71 TL",kredi karti,TESLİM EDİLDİ
+SP-1051,Deniz Kaya,deniz.kaya29@gmail.com,konya,04.06.2026,Python Eğitim Kitabı,Kitap,1,287.59,Kredi Kartı ,Kargoda
+SP-1052,Ayşe Kaya,ayse.kaya71@outlook.com,Antalaya,21/08/2026,Dumbell Seti,Spor,1,825.81,Kapıda Ödeme,İptal
+SP-1053,Merve Arslan,merve.arslan48@hotmail.com,BURSA,13.02.2026,Roman Kitap,Kitap,1,124.08,kapida odeme,Teslim Edildi
+SP-1054,  Merve Yılmaz ,merve.yilmaz85@yahoo.com,Istanbul,12-10-26,Yoga Matı,spor,1,₺330.12,havale,Teslim Edildi
+SP-1055,ahmet demir,ahmet.demir19@,adana,16.01.2026,Yoga Matı,SPOR,1,"360,81 TL",kredi karti,İade
+SP-1056,  Okan Yılmaz ,okan.yilmaz85@yahoo.com,BURSA,2026-04-21,Telefon Kılıfı,Aksesuar,2,89.91,Kredi Kartı,kargoda
+SP-1057,,ahmet.sahin16@gmail.com,Bursa,2026-07-14,Yoga Matı,Spor,3,"433,60 TL",kapida odeme,İade
+SP-1406,Ali Şahin,ali.sahin7@outlook.com,Ankara,2026-08-15,Kahve Makinesi,Ev,1,₺1805.68,kredi karti,İptal
+SP-1058,Ahmet Arslan,, İstanbul ,"March 29, 2026",Powerbank 10000mAh,Elektronik,2,644.84,kapida odeme,teslim edildi
+SP-1059,Can Kaya,can.kaya10@gmail.com,Ankara,2026-06-28,Roman Kitap,kitap,2,"183,17 TL",Kredi Kartı ,TESLİM EDİLDİ
+SP-1060,Elif Kılıç,elif.kilic80@outlook.com,ADANA,2026-08-14,Tost Makinesi,Ev ,4,1193.80,Kredi Kartı,İade
+SP-1061,Ahmet Aydın,ahmet.aydin65@yahoo.com,antalya,22-01-26,Yoga Matı,Spor,3,173.02,Kapıda Ödeme,kargoda
+SP-1062,Deniz Kaya,deniz.kaya68@hotmail.com,İzmir,2026-06-23,kahve makinesi,Ev,1,"2386,09",kapida odeme,İade
+SP-1063,ALI ÇELIK,ali.celik45@outlook.com,Adana,08.03.2026,Tost Makinesi,Ev,1,₺1660.61,kredi karti,İade
+SP-1064,  Burak Öztürk ,burak.ozturk99@yahoo.con,ANKARA,"June 1, 2026",Kahve Makinesi,Ev,1,"1732,20",kapida odeme,Teslim Edildi
+SP-1065,MEHMET DEMIR,mehmet.demir57@gmail.com,adana,16-08-26,Telefon Kılıfı,Aksesuar,3,"217,96 TL",Havale/EFT,İptal
+SP-1066,Zeynep Kılıç,zeynep.kilic21@hotmail.com,ANKARA,2026-01-27,Python Eğitim Kitabı,Kitap,1,290.80,Kredi Kartı ,teslim edildi
+SP-1067,Okan Doğan,okan.dogan45@gmail.com,bursa,2026-05-01,Telefon Kılıfı ,Aksesuar,1,217.90,Kredi Kartı ,İade
+SP-1068,  Deniz Demir ,, İzmir,04/03/2026,Python Eğitim Kitabı,Kitab,0,"287,66",Havale/EFT,kargoda
+SP-1069,Deniz Demir,deniz.demir86@gmail.com,İzmir,27/09/2026,Yoga Matı,Spor,2,-278.77,havale,kargoda
+SP-1070,Deniz Yılmaz,,izmir,2026-03-31,Dumbell Seti,Spor,1,"951,96 TL",Kredi Kartı ,TESLİM EDİLDİ
+SP-1071,Ahmet Çelik,ahmet.celik66@yahoo.com,ANTALYA,2026-01-19,Laptop Çantası,Aksesuar,-1,274.09,kapida odeme,İade
+SP-1072,Deniz Arslan,deniz.arslan67@outlook.com,adana,09.08.2026,Roman Kitap,Kitap,1,114.07,kapida odeme,teslim edildi
+SP-1073,Mehmet Arslan,mehmet.arslan56@outlook.com,Konya,2026-02-08,Dumbell Seti,Spor,2,"712,99",Kredi Kartı ,TESLİM EDİLDİ
+SP-1074,Ahmet Demir,ahmet.demir5@hotmail.com,İzmir,2026-02-09,Powerbank 10000mAh,Elektronik,2,394.40,kapida odeme,İptal
+SP-1075,Okan Doğan,okan.dogan37@yahoo.con,ANKARA,20.08.2026,Powerbank 10000mAh,Elektronk,1,"404,71 TL",havale,
+SP-1269,Deniz Kılıç,deniz.kilic2@gmail.com,İstanbul,26/09/2026,Laptop Çantası,Aksesuvar,2,535.97,Havale/EFT,Teslim Edildi
+SP-1076,Okan Çelik,,Ankara ,02.05.2026,telefon kılıfı,Aksesuar,4,"195,24",kredi karti,İade
+SP-1077,Ayşe Çelik,,izmir,2026-08-19,Roman Kitap,Kitap,2,,Kredi Kartı,TESLİM EDİLDİ
+SP-1078,Merve Kaya,merve.kaya45@outlook.com,izmir,10.10.2026,Kahve Makinesi,EV,1,"1251,94 TL",Kapıda Ödeme,TESLİM EDİLDİ
+SP-1079,Merve Kılıç,merve.kilic74@outlook.com,konya,2026-01-16,Kablosuz Kulaklık,Elektronik,-1,₺1068.93,kapida odeme,
+SP-1080,Ali Arslan,ali.arslan44@hotmail.com,Adana,26/06/2026,Powerbank 10000mAh,Elektronik,1,575.45,Havale/EFT,İade
+SP-1081,  Mehmet Kaya ,mehmet.kaya21@outlook.com,Adana,23-03-26,Kablosuz Kulaklık,Elektronik,1,"667,66",Havale/EFT,Teslim Edildi
+SP-1082,Fatma Kılıç,fatma.kilic87@yahoo.com,İstanbul,09/08/2026,Dumbell Seti,spor,1,434.06,havale,Kargoda
+SP-1083,Ayşe Öztürk,,Istanbul,2026-06-23,Kahve Makinesi,Ev,2,1935.82,Kapıda Ödeme,Kargoda
+SP-1084,Emre Arslan,EMRE.ARSLAN79@OUTLOOK.COM,Antalaya,03.06.2026,Kahve Makinesi,Ev,2,1951.07,kredi karti,iptal
+SP-1085,mustafa kılıç,mustafa.kilic61@outlook.com,Konya,"October 24, 2026",Yoga Matı,Spor,2,389.03,kredi karti,Kargoda
+SP-1248,ELIF DEMIR,elif.demir60@gmail.com,ankara,01.08.2026,Tost Makinesi,Ev,1,955.99,kredi karti,Teslim Edildi
+SP-1086,Fatma Yılmaz,fatma.yilmaz79@yahoo.com,adana,12-03-26,Python Eğitim Kitabı,Kitap,1,255.29,Kapıda Ödeme,Kargoda
+SP-1087,Can Aydın,can.aydin29@outlook.com,Adana,08/09/2026,Yoga Matı,spor,1,"333,02",kapida odeme,iptal
+SP-1088,Merve Aydın,merve.aydin57@outlook.com,Ankara,03.10.2026,Telefon Kılıfı,AKSESUAR,1,"115,19",Havale/EFT,İptal
+SP-1089,AHMET KAYA,ahmet.kaya71@hotmail.com,bursa,13/04/2026,Roman Kitap,Kitap,1,"112,94 TL",Kredi Kartı,teslim edildi
+SP-1090,Okan Demir,OKAN.DEMIR51@YAHOO.COM,adana,2026-05-29,roman kitap,Kitap,1,-184.69,Kredi Kartı ,teslim edildi
+SP-1091,OKAN DEMIR,okan.demir59@outlook.com, İstanbul ,01/06/2026,Kahve Makinesi,Ev,,1976.45,kredi karti,Kargoda
+SP-1092,  Mehmet Demir ,mehmet.demir97@outlook.com,izmir,2026-10-21,Python Eğitim Kitabı,KİTAP,1,"257,66",havale,iptal
+SP-1093,Deniz Kaya,deniz.kaya59@outlook.com,Antalaya,03/10/2026,Yoga Matı,Spor,1,260.26,kredi karti,teslim edildi
+SP-1094,Ahmet Doğan,ahmet.dogan57@gmail.com,adana,16/02/2026,Kahve Makinesi,Ev,2,"1364,96",havale,Kargoda
+SP-1095,deniz yılmaz,deniz.yilmaz55@outlook.com,Antalaya,2026-02-05,Roman Kitap,Kitap,1,,Kredi Kartı ,TESLİM EDİLDİ
+SP-1096,MERVE ÖZTÜRK,MERVE.OZTURK45@GMAIL.COM,Antalaya,07.03.2026,Roman Kitap ,Kitap,5,"80,43",kapida odeme,iptal
+SP-1097,Merve Şahin,merve.sahin98gmail.com,Adana,09.01.2026,Laptop Çantası ,Aksesuar,1,503.34,Havale/EFT,Teslim Edildi
+SP-1098,Can Şahin,can.sahin74@outlook.com,Konya,14/06/2026,Kablosuz Kulaklık,elektronik,5,"555,10",KK,iptal
+SP-1099,Burak Öztürk,burak.ozturk68@outlook.com,Bursa ,"July 12, 2026",Kahve Makinesi,Ev ,5,"2039,93",kapida odeme,TESLİM EDİLDİ
+SP-1100,can doğan,,adana,2026-01-27,Telefon Kılıfı,Aksesuar,1,,havale,İptal
+SP-1101,Okan Yılmaz,okan.yilmaz62@hotmail.com,adana,2026-05-03,Laptop Çantası,Aksesuar,,"765,44",Kredi Kartı ,İade
+SP-1102,Elif Kaya,elif.kaya6@hotmail.com,Istanbul,"October 27, 2026",Python Eğitim Kitabı,Kitap,1,362.79,Kapıda Ödeme,Kargoda
+SP-1103,ALI ARSLAN,ALI.ARSLAN70@YAHOO.COM,Antalya,2026-01-31,Python Eğitim Kitabı,Kitap,2,₺290.60,Havale/EFT,Teslim Edildi
+,Ayşe Demir,ayse.demir79@yahoo.com,İstanbul,10/10/2026,kablosuz kulaklık,Elektronik,0,"614,04 TL",kapida odeme,iptal
+SP-1105,Emre Demir,emre.demir33@outlook.com,Bursa,2026-07-27,Powerbank 10000mAh,Elektronik,2,667.22,Kredi Kartı ,teslim edildi
+SP-1106,Ahmet Yılmaz,ahmet.yilmaz13@gmail.com,KONYA ,18/10/2026,telefon kılıfı,Aksesuar,3,75.71,Kapıda Ödeme,iptal
+SP-1107,Ahmet Şahin,ahmet.sahin39@hotmail.com,ANTALYA,2026-07-19,Tost Makinesi,Ev,3,858.61,kredi karti,teslim edildi
+SP-1108,zeynep kılıç,zeynep.kilic35@yahoo.com,izmir,12.07.2026,Tost Makinesi,Ev,1,1750.34,KK,iptal
+SP-1109,Mustafa Demir,,Istanbul,18/08/2026,Roman Kitap,Kitap,üç,111.17,kapida odeme,teslim edildi
+SP-1389,Deniz Aydın,deniz.aydin54@outlook.com,ankara,19/06/2026,Telefon Kılıfı,aksesuar,2,112.84,Kapıda Ödeme,İptal
+SP-1110,Ahmet Çelik,ahmet.celik32@hotmail.com,ANKARA,04/06/2026,roman kitap,kitap,1,120.41,havale,Kargoda
+SP-1385,ahmet öztürk,ahmet.ozturk54@gmail.com,İzmir,2026-02-02,Laptop Çantası,Aksesuar,1,760.85,Kapıda Ödeme,TESLİM EDİLDİ
+SP-1111,fatma arslan,fatma.arslan51@outlook.com,BURSA,2026-06-18,Tost Makinesi,Ev,,N/A,Havale/EFT,TESLİM EDİLDİ
+SP-1112,Elif Aydın,elif.aydin63@hotmail.com,İzmr,21/07/2026,Telefon Kılıfı,aksesuar,5,"243,27 TL",Kredi Kartı ,Teslim Edildi
+SP-1113,Emre Çelik,emre.celik82@outlook.com,adana,05/08/2026,powerbank 10000mah,Elektronik,3,"627,59",kapida odeme,
+SP-1114,Can Yılmaz,can.yilmaz14@hotmail.com,IZMIR,23-01-26,Dumbell Seti,Spor,3,891.14,Kredi Kartı,
+SP-1115,Ayşe Çelik,ayse.celik58@outlook.com,Konya,"September 14, 2026",Laptop Çantası,Aksesuar,2,"530,87 TL",Kapıda Ödeme,teslim edildi
+SP-1116,ali aydın,ali.aydin93@yahoo.com, İzmir,2026-02-28,Python Eğitim Kitabı,KİTAP,2,368.22,kapida odeme,İptal
+SP-1117,Elif Şahin,elif.sahin95@hotmail.com,BURSA,2026-04-20,Roman Kitap,Kitap,1,151.87,Kredi Kartı ,İade
+SP-1118,Can Aydın,can.aydin59@hotmail.com,ADANA,2026-02-13,Tost Makinesi,Ev,,1127.50,KK,İade
+SP-1119,Selin Öztürk,selin.ozturk23@hotmail.com,Ankara ,19-08-26,Roman Kitap,Kitap,2,"94,15",Kredi Kartı ,İptal
+SP-1120,Mustafa Arslan,mustafa.arslan98@hotmail.com, İzmir,2026-05-28,Roman Kitap,Kitab,1,"162,32 TL",Kapıda Ödeme,teslim edildi
+SP-1121,Can Yılmaz,can.yilmaz97@hotmail.com,istanbul,2026-06-28,python eğitim kitabı,Kitap,,"311,12 TL",Kapıda Ödeme,teslim edildi
+SP-1122,  Merve Kılıç ,merve.kilic8@outlook.com,Antalya,2026-06-15,Roman Kitap,Kitap,1,"91,58 TL",kapida odeme,
+SP-1123,  Okan Yılmaz ,okan.yilmaz92@outlook.com,Konya,21/07/2026,Yoga Matı,Spor,1,,kredi karti,kargoda
+SP-1124,Mustafa Doğan,mustafa.dogan75@gmail.com,Konya,23-08-26,Yoga Matı,Spor,4,₺358.41,Kredi Kartı ,Kargoda
+SP-1125,Ali Aydın,ali.aydin44gmail.com,Adana,,Yoga Matı ,Spor,2,,havale,
+SP-1126,Mehmet Çelik,mehmet.celik22@gmail.com,Izmir,2026-04-30,powerbank 10000mah,Elektronik,1,"561,84",Kredi Kartı ,İptal
+SP-1127,AHMET YILMAZ,ahmet.yilmaz10@hotmail.com,ADANA,,Dumbell Seti,spor,5,971.98,Kredi Kartı,TESLİM EDİLDİ
+SP-1128,Selin Demir,selin.demir79@yahoo.com,ISTANBUL,13.03.2026,Python Eğitim Kitabı,Kitap,1,264.29,kredi karti,
+SP-1129,Fatma Doğan,fatma.dogan85@outlook.con,Antalya,2026-07-20,Tost Makinesi,Ev,2,"1360,01",kredi karti,Kargoda
+SP-1130,Can Yılmaz,can.yilmaz47@hotmail.com,KONYA ,2026-10-28,Dumbell Seti,spor,1,"1053,75 TL",kapida odeme,Kargoda
+SP-1131,mustafa öztürk,mustafa.ozturk11@hotmail.com,Ankara ,20.07.2026,Powerbank 10000mAh,Elektronik,2,₺556.21,Kredi Kartı,iptal
+SP-1015,Ahmet Aydın,,adana,"October 7, 2026",Telefon Kılıfı,AKSESUAR,1,"181,05 TL",Kredi Kartı,iptal
+SP-1132,Fatma Kaya,,adana,2026-01-06,Roman Kitap,KİTAP,-1,"85,08 TL",havale,TESLİM EDİLDİ
+SP-1133,  Deniz Kaya ,deniz.kaya74@gmail.com,antalya,13.09.2026,Kablosuz Kulaklık,Elektronik,1,701.26,Kredi Kartı,teslim edildi
+SP-1134,Fatma Yılmaz,fatma.yilmaz5@yahoo.com,ankara,2026-06-13,Python Eğitim Kitabı,Kitap,4,"267,35",Kredi Kartı,Teslim Edildi
+SP-1413,MUSTAFA ARSLAN,mustafa.arslan27@gmail.com,Izmir,"April 9, 2026",Powerbank 10000mAh,Elektronik,2,677.90,kapida odeme,TESLİM EDİLDİ
+SP-1135,mustafa kaya,mustafa.kaya59@gmail.com,izmir,05.06.2026,Python Eğitim Kitabı,Kitap,3,"387,85",Havale/EFT,
+SP-1136,Mehmet Yılmaz,mehmet.yilmaz2outlook.com,Adana,07.06.2026,Roman Kitap,kitap,2,73.11,Havale/EFT,
+SP-1137,okan doğan,okan.dogan13@hotmail.com,BURSA,2026-10-18,Roman Kitap,kitap,1,161.11,kredi karti,Kargoda
+SP-1138,Fatma Demir,fatma.demir16@outlook.com,ankra,2026-08-26,tost makinesi,Ev,1,₺819.87,Kapıda Ödeme,iptal
+SP-1139,,mehmet.kaya23@gmail.com,Konya,2026-10-09,Laptop Çantası,Aksesuvar,-1,₺782.62,Kapıda Ödeme,Teslim Edildi
+SP-1140,Burak Kaya,burak.kaya26@yahoo.com,İst.,2026-06-19,tost makinesi,Ev ,0,1344.73,kapida odeme,Kargoda
+SP-1141,MEHMET AYDIN,mehmet.aydin79@hotmail.com,bursa,09/10/2026,laptop çantası,Aksesuar,1,"749,57 TL",Havale/EFT,Kargoda
+SP-1142,Burak Doğan,burak.dogan63@outlook.com,Antalya,19.05.2026,Kablosuz Kulaklık ,ELEKTRONİK,3,1192.05,Kapıda Ödeme,iptal
+SP-1143,  Emre Kılıç ,emre.kilic95@gmail.com,ankra,2026-07-18,Laptop Çantası,aksesuar,1,"785,69 TL",KK,İade
+,selin şahin,selin.sahin78hotmail.com,Bursa,2026-04-14,Python Eğitim Kitabı,Kitap,-1,"310,11",KK,İade
+SP-1145,Emre Kaya,emre.kaya51@gmail.com,izmir,22.03.2026,Kahve Makinesi,Ev,5,"2879,54",Kapıda Ödeme,İade
+SP-1146,FATMA KILIÇ,fatma.kilic1@yahoo.com,konya,2026-01-17,Telefon Kılıfı,AKSESUAR,2,"131,89 TL",Havale/EFT,teslim edildi
+SP-1147,Zeynep Aydın,zeynep.aydin94@outlook.com,izmir,"February 4, 2026",Telefon Kılıfı ,Aksesuar,5,180.88,kapida odeme,Kargoda
+SP-1148,Zeynep Doğan,ZEYNEP.DOGAN88@HOTMAIL.COM,istanbul,18.01.2026,Roman Kitap,KİTAP,1,"83,19",kredi karti,Kargoda
+SP-1149,Zeynep Kılıç,ZEYNEP.KILIC78@YAHOO.COM,ISTANBUL,2026-04-08,Tost Makinesi,Ev,2,1682.55,Kredi Kartı ,iptal
+SP-1150,Mehmet Yılmaz,,Ankara ,"May 30, 2026",Dumbell Seti,Spor,1,402.67,kapida odeme,kargoda
+SP-1151,Mehmet Aydın,mehmet.aydin29@outlook.com,ankra,2026-02-19,Roman Kitap,KİTAP,1,118.02,kapida odeme,İptal
+SP-1152,Can Arslan,can.arslan92@gmail.com,antalya,2026-03-17,Tost Makinesi,Ev ,0,1669.82,kapida odeme,
+SP-1153,fatma demir,fatma.demir50@yahoo.com,Konya,2026-08-23,tost makinesi,Ev,4,983.67,kredi karti,Kargoda
+SP-1154,Okan Kaya,okan.kaya53@outlook.com,Bursa,2026-08-31,Tost Makinesi,EV,3,₺1557.50,Havale/EFT,Kargoda
+SP-1155,,ahmet.arslan36@yahoo.com,ADANA,27/04/2026,Yoga Matı,SPOR,1,419.11,Havale/EFT,Kargoda
+SP-1156,Okan Öztürk,okan.ozturk21@gmail.com,Antalya,2026-09-26,python eğitim kitabı,Kitap,3,362.28,Kapıda Ödeme,İptal
+SP-1157,Deniz Şahin,deniz.sahin88@gmail.com,Bursa,2026-04-01,Yoga Matı,Spor,1,260.51,KK,iptal
+SP-1158,  Merve Kılıç ,merve.kilic53@gmail.com,KONYA ,31.08.2026,Laptop Çantası,Aksesuar,2,721.41,havale,iptal
+SP-1159,Mustafa Öztürk,mustafa.ozturk80@yahoo.com,İstanbul,2026-07-11,Dumbell Seti,Spor,1,721.30,Kapıda Ödeme,kargoda
+SP-1160,  Merve Çelik ,merve.celik67@hotmail.com,konya,"July 26, 2026",Yoga Matı,Spor,5,346.84,Kredi Kartı,iptal
+SP-1161,Selin Kılıç,selin.kilic61@outlook.com,KONYA ,"October 13, 2026",Laptop Çantası,Aksesuar,2,"438,74",Havale/EFT,TESLİM EDİLDİ
+SP-1382,Mustafa Doğan,mustafa.dogan42@yahoo.com,Izmir,2026-01-23,powerbank 10000mah,Elektronik,,698.13,Havale/EFT,kargoda
+SP-1162,Zeynep Şahin,zeynep.sahin60@gmail.com,KONYA ,2026-10-25,yoga matı,Spor,4,276.14,Kredi Kartı,teslim edildi
+SP-1163,Merve Demir,merve.demir59@hotmail.com,adana,2026-02-11,Telefon Kılıfı,Aksesuar,1,"248,55 TL",KK,Teslim Edildi
+SP-1164,Selin Demir,selin.demir55@yahoo.com,Bursa,20.01.2026,Python Eğitim Kitabı,Kitap,,"368,45",Havale/EFT,İptal
+SP-1165,FATMA AYDIN,fatma.aydin6@outlook.com,bursa,2026-09-26,Yoga Matı,SPOR,1,,kapida odeme,İade
+SP-1166,Ahmet Şahin,ahmet.sahin22@gmail.com,ADANA,2026-07-12,Laptop Çantası,Aksesuar,1,₺649.94,Kredi Kartı,Teslim Edildi
+SP-1167,Deniz Kaya,deniz.kaya27@gmail.com,adana,2026-09-24,Roman Kitap,kitap,1,127.76,Havale/EFT,teslim edildi
+SP-1168,Selin Şahin,selin.sahin21@gmail.com,ankra,04.09.2026,yoga matı,Spor,5,399.45,kredi karti,teslim edildi
+SP-1169,  Emre Doğan ,emre.dogan38@outlook.com,İstanbul,"January 21, 2026",Powerbank 10000mAh,Elektronik,1,,Kredi Kartı,teslim edildi
+SP-1170,  Merve Demir ,merve.demir94@gmail.com,Izmir,25/07/2026,Telefon Kılıfı,Aksesuar,4,"122,45 TL",kredi karti,kargoda
+SP-1171,Mehmet Yılmaz,mehmet.yilmaz57@hotmail.com,konya,2026-01-15,Telefon Kılıfı,Aksesuar,4,79.71,Kredi Kartı,kargoda
+SP-1172,Ayşe Çelik,ayse.celik93@hotmail.com,adana,2026-09-23,Dumbell Seti,Spor,3,"408,65",kapida odeme,İptal
+SP-1471,Fatma Arslan,fatma.arslan41@outlook.com,ADANA,16/09/2026,Powerbank 10000mAh,elektronik,3,"436,18 TL",Havale/EFT,
+SP-1173,Mehmet Doğan,mehmet.dogan64@,Bursa ,19.06.2026,tost makinesi,Ev,2,760.02,Kredi Kartı ,Kargoda
+SP-1174,Emre Kılıç,,Bursa ,09-10-26,Python Eğitim Kitabı,Kitap,1,201.12,Kredi Kartı,İptal
+SP-1175,Merve Şahin,,konya,2026-01-02,Python Eğitim Kitabı,KİTAP,3,"259,67 TL",kapida odeme,TESLİM EDİLDİ
+SP-1176,  Ayşe Çelik ,,bursa,05-03-26,Tost Makinesi,Ev,1,915.51,Kredi Kartı,
+SP-1177,CAN ÖZTÜRK,can.ozturk75@hotmail.com,ANKARA,2026-06-14,Tost Makinesi,Ev,2,1231.23,havale,İptal
+SP-1178,,elif.demir90@outlook.com,ANTALYA,13.04.2026,Telefon Kılıfı,AKSESUAR,2,"138,42 TL",Kredi Kartı ,TESLİM EDİLDİ
+SP-1179,Selin Kılıç,selin.kilic55@gmail.com,İst.,2026-01-28,Roman Kitap,Kitap,4,₺157.65,havale,iptal
+SP-1180,Fatma Doğan,fatma.dogan72@hotmail.com,Antalaya,2026-09-19,Kablosuz Kulaklık,Elektronik,1,"719,01 TL",Kapıda Ödeme,Kargoda
+SP-1181,Can Yılmaz,can.yilmaz57@hotmail.com,adana,2026-07-08,Kablosuz Kulaklık,Elektronik,1,-1007.75,kredi karti,İptal
+SP-1182,  Mehmet Demir ,mehmet.demir21outlook.com,Bursa ,21.03.2026,Kahve Makinesi,EV,1,"1174,51",kredi karti,iptal
+SP-1183,Emre Aydın,,Ankara,19.06.2026,Kahve Makinesi,EV,0,1405.91,Havale/EFT,Teslim Edildi
+SP-1184,Ahmet Aydın,ahmet.aydin37@gmail.com,konya,21/09/2026,Roman Kitap ,Kitap,4,N/A,KK,İptal
+SP-1185,Emre Doğan,emre.dogan88@yahoo.com,ANKARA,2026-08-11,Kahve Makinesi,Ev,1,916.86,KK,kargoda
+SP-1186,Emre Çelik,emre.celik58@yahoo.com,İst.,"March 2, 2026",Kahve Makinesi,Ev,3,1062.02,kredi karti,Teslim Edildi
+SP-1187,Ali Çelik,ali.celik85@gmail.com,ANTALYA,20-07-26,Tost Makinesi,Ev,3,795.16,KK,iptal
+SP-1188,ayşe yılmaz,ayse.yilmaz27@outlook.com,ADANA,14/03/2026,Kablosuz Kulaklık,elektronik,1,"879,54",havale,Teslim Edildi
+SP-1189,Burak Kaya,,ANTALYA,10.04.2026,Yoga Matı,spor,2,N/A,KK,TESLİM EDİLDİ
+SP-1190,  Ahmet Aydın ,ahmet.aydin47@hotmail.com,IZMIR,"August 25, 2026",Laptop Çantası,Aksesuar,2,682.11,Havale/EFT,teslim edildi
+SP-1191,Ali Kaya,ali.kaya75@yahoo.com,ankara,10/10/2026,Powerbank 10000mAh,Elektronk,3,"656,84",kapida odeme,iptal
+SP-1192,Zeynep Doğan,zeynep.dogan22@hotmail.com,Ankara,2026-10-17,Kablosuz Kulaklık,Elektronik,3,947.01,kredi karti,İade
+SP-1193,Ali Aydın,ali.aydin61@yahoo.com, İstanbul ,15.06.2026,Laptop Çantası,AKSESUAR,1,273.54,kredi karti,TESLİM EDİLDİ
+,Can Çelik,can.celik45@yahoo.com,antalya,2026-03-13,Roman Kitap,Kitap,1,"196,45",kredi karti,TESLİM EDİLDİ
+SP-1195,Burak Şahin,burak.sahin27@hotmail.com,Bursa,2026-01-23,Roman Kitap,kitap,2,,kapida odeme,TESLİM EDİLDİ
+SP-1196,Selin Kılıç,selin.kilic28@yahoo.com,BURSA,2026-03-29,Kablosuz Kulaklık,Elektronk,2,"1108,88 TL",Kredi Kartı ,TESLİM EDİLDİ
+SP-1197,  Selin Kılıç ,selin.kilic65@yahoo.com,Antalya,01/09/2026,Powerbank 10000mAh,Elektronik,,391.93,Kredi Kartı,teslim edildi
+SP-1198,Okan Öztürk,okan.ozturk62@yahoo.com,konya,22/10/2026,Kahve Makinesi,ev,4,"1867,57",havale,teslim edildi
+SP-1199,  Fatma Yılmaz ,fatma.yilmaz41@yahoo.com,Ankara ,27.10.2026,Kablosuz Kulaklık,Elektronk,bir,883.49,Kredi Kartı ,
+SP-1200,Mehmet Aydın,mehmet.aydin91@yahoo.com,KONYA ,2026-03-02,Kahve Makinesi,Ev,1,2176.30,Kredi Kartı,İptal
+SP-1201,Mehmet Öztürk,mehmet.ozturk12@gmail.com,İzmr,20-01-26,Kablosuz Kulaklık,Elektronik,3,1053.28,KK,iptal
+SP-1202,Burak Arslan,burak.arslan25@gmail.com,Antalya,bilinmiyor,Python Eğitim Kitabı,Kitap,3,182.57,kapida odeme,TESLİM EDİLDİ
+SP-1203,mustafa kılıç,mustafa.kilic37@outlook.com,KONYA ,2026-04-10,Laptop Çantası ,Aksesuar,0,534.76,kredi karti,teslim edildi
+SP-1204,Emre Doğan,emre.dogan49@yahoo.com,Konya,2026-08-23,Yoga Matı,Spor,3,"412,83 TL",Havale/EFT,iptal
+SP-1205,Burak Şahin,burak.sahin34@hotmail.com,bursa,25-06-26,Dumbell Seti,Spor,1,"688,70 TL",Havale/EFT,iptal
+SP-1206,  Elif Şahin ,ELIF.SAHIN32@OUTLOOK.COM, İstanbul ,2026-02-10,Laptop Çantası,Aksesuar,4,654.49,havale,Teslim Edildi
+SP-1207,elif demir,elif.demir55@yahoo.com,ISTANBUL,21.07.2026,Kahve Makinesi,Ev,1,1544.61,Havale/EFT,kargoda
+SP-1208,Mustafa Kılıç,mustafa.kilic31@outlook.com,ANTALYA,05/04/2026,Powerbank 10000mAh,Elektronik,2,"430,17",Havale/EFT,Kargoda
+SP-1209,  Merve Kaya ,merve.kaya95@hotmail.com,ISTANBUL,13/09/2026,Yoga Matı,SPOR,2,"391,23",kapida odeme,iptal
+SP-1210,ayşe demir,ayse.demir96@outlook.com,izmir,12/05/2026,Kablosuz Kulaklık,Elektronk,1,"611,60",KK,
+SP-1211,Emre Çelik,emre.celik11@yahoo.com,Bursa,2026-03-16,Dumbell Seti,Spor,2,627.56,Kapıda Ödeme,Kargoda
+SP-1212,Zeynep Çelik,zeynep.celik47@yahoo.com,ankara,2026-03-06,Yoga Matı,Spor,1,331.62,kredi karti,teslim edildi
+SP-1213,Okan Arslan,okan.arslan14@outlook.com,İstanbul,2026-07-19,Kahve Makinesi,ev,3,1023.80,Kapıda Ödeme,TESLİM EDİLDİ
+SP-1214,Merve Arslan,merve.arslan90@hotmail.com,bursa,16.10.2026,Python Eğitim Kitabı,Kitap,2,414.00,Kapıda Ödeme,kargoda
+SP-1215,Mustafa Çelik,mustafa.celik45@outlook.com,Istanbul,2026-09-09,Telefon Kılıfı ,Aksesuar,1,117.68,Kapıda Ödeme,iptal
+SP-1216,Fatma Öztürk,fatma.ozturk49@hotmail.com,BURSA,2026-09-22,Kahve Makinesi,Ev,1,₺1905.34,KK,iptal
+SP-1217,Mehmet Çelik,mehmet.celik25outlook.com,istanbul,2026-01-12,Powerbank 10000mAh,Elektronik,2,554.76,Havale/EFT,Teslim Edildi
+SP-1218,Zeynep Öztürk,,konya,29.01.2026,yoga matı,spor,1,₺385.72,kredi karti,İptal
+SP-1219,emre şahin,emre.sahin59@gmail.com,ANKARA,09/06/2026,Roman Kitap,Kitap,1,170.26,Kapıda Ödeme,teslim edildi
+,okan yılmaz,okan.yilmaz36@gmail.com,ankara,2026-01-22,Laptop Çantası,Aksesuar,1,785.30,Kapıda Ödeme,teslim edildi
+SP-1221,OKAN YILMAZ,okan.yilmaz63@hotmail.com,antalya,2026-06-27,Kablosuz Kulaklık,Elektronik,1,716.64,Kredi Kartı ,İade
+SP-1222,Can Çelik,can.celik94@yahoo.com,Konya,11.10.2026,Kahve Makinesi,ev,1,"2503,19",KK,kargoda
+SP-1223,Okan Yılmaz,OKAN.YILMAZ85@YAHOO.COM,Adana,"October 10, 2026",Tost Makinesi,EV,3,1642.51,Kredi Kartı,teslim edildi
+SP-1224,Fatma Kaya,fatma.kaya63outlook.com,Ankara,2026-02-06,Python Eğitim Kitabı,kitap,1,"225,99 TL",kapida odeme,kargoda
+SP-1225,merve aydın,merve.aydin39@gmail.com,Antalaya,29.04.2026,Kablosuz Kulaklık,Elektronik,-1,"1067,73 TL",Kapıda Ödeme,TESLİM EDİLDİ
+SP-1226,Burak Arslan,burak.arslan44@hotmail.com,Antalaya,"June 30, 2026",Roman Kitap,Kitap,1,184.77,Havale/EFT,Kargoda
+SP-1227,Selin Doğan,selin.dogan58@yahoo.com,istanbul,2026-05-26,Laptop Çantası,Aksesuar,2,456.28,havale,iptal
+SP-1228,okan doğan,,İzmr,2026-05-08,kahve makinesi,EV,4,2179.54,Kredi Kartı ,İptal
+SP-1229,mehmet arslan,mehmet.arslan74@,İst.,21.06.2026,Tost Makinesi,Ev ,1,"1601,47",Kredi Kartı,İptal
+SP-1230,BURAK ÖZTÜRK,BURAK.OZTURK65@HOTMAIL.COM,adana,21.07.2026,Kablosuz Kulaklık,Elektronik,1,678.59,Kapıda Ödeme,Kargoda
+SP-1231,Ayşe Arslan,ayse.arslan56@hotmail.com,Bursa,2026-09-07,Tost Makinesi,ev,2,1519.85,kredi karti,İptal
+SP-1232,Ayşe Öztürk,AYSE.OZTURK99@OUTLOOK.COM,izmir,15.08.2026,Roman Kitap,Kitap,1,₺117.48,kredi karti,İade
+SP-1233,Deniz Yılmaz,deniz.yilmaz2@outlook.com,Istanbul,30/08/2026,Laptop Çantası,aksesuar,4,"771,92 TL",KK,iptal
+SP-1234,DENIZ YILMAZ,deniz.yilmaz37@hotmail.com,ANTALYA,"August 27, 2026",roman kitap,Kitap,-1,145.79,kapida odeme,iptal
+SP-1235,Fatma Öztürk,FATMA.OZTURK69@GMAIL.COM,ANTALYA,15/10/2026,kahve makinesi,Ev,1,"3146,21 TL",Kredi Kartı,iptal
+SP-1236,Zeynep Aydın,zeynep.aydin8@outlook.com,Konya,12.10.2026,Dumbell Seti,Spor,1,"837,66",Havale/EFT,TESLİM EDİLDİ
+SP-1237,Mustafa Şahin,mustafa.sahin70@hotmail.con,Ankara ,,Tost Makinesi,Ev,5,"868,02",KK,TESLİM EDİLDİ
+SP-1238,Zeynep Kaya,zeynep.kaya19@gmail.com,bursa,05.06.2026,Kahve Makinesi,Ev,2,2125.81,KK,iptal
+SP-1239,  Ahmet Kılıç ,ahmet.kilic88@gmail.com,adana,10/03/2026,Tost Makinesi,Ev,2,993.55,Havale/EFT,Kargoda
+SP-1240,Ahmet Öztürk,ahmet.ozturk26@,Bursa ,08.09.2026,Kablosuz Kulaklık,Elektronik,5,1144.08,Kredi Kartı,Teslim Edildi
+SP-1241,  Can Kaya ,can.kaya69@yahoo.com,ISTANBUL,22/09/2026,Python Eğitim Kitabı,Kitap,4,289.66,Kredi Kartı,iptal
+SP-1242,Deniz Doğan,deniz.dogan24@hotmail.com,IZMIR,2026-04-02,Telefon Kılıfı,Aksesuar,,"148,08",KK,teslim edildi
+SP-1243,Deniz Kaya,deniz.kaya50@hotmail.com,bursa,29.03.2026,Powerbank 10000mAh,Elektronik,1,345.67,havale,TESLİM EDİLDİ
+SP-1244,  Ali Arslan ,ali.arslan80outlook.com,Bursa ,2026-10-06,Yoga Matı,Spor,,337.94,Kredi Kartı,kargoda
+SP-1245,fatma doğan,fatma.dogan19@gmail.com,İstanbul,2026-01-17,Yoga Matı,Spor,2,335.93,havale,Teslim Edildi
+SP-1246,Selin Kılıç,selin.kilic5@gmail.com,izmir,2026-07-14,Tost Makinesi,Ev,1,₺1566.04,Kapıda Ödeme,kargoda
+SP-1247,Can Öztürk,can.ozturk81@gmail.com,Adana,28/05/2026,Kahve Makinesi,Ev,-1,1382.64,Kredi Kartı ,İade
+SP-1248,ELIF DEMIR,elif.demir60@gmail.com,ankara,01.08.2026,Tost Makinesi,Ev,1,955.99,kredi karti,Teslim Edildi
+SP-1249,Ali Çelik,ali.celik51@gmail.com,Ankara ,2026-06-23,Kahve Makinesi,Ev,,2164.99,Kapıda Ödeme,TESLİM EDİLDİ
+SP-1250,Elif Öztürk,elif.ozturk69@gmail.con,ADANA,01/07/2026,Kablosuz Kulaklık ,elektronik,1,1076.33,kapida odeme,
+SP-1251,Mehmet Kılıç,mehmet.kilic5@outlook.com,BURSA,10.07.2026,Powerbank 10000mAh,Elektronik,3,"645,84 TL",kredi karti,teslim edildi
+SP-1252,Elif Doğan,elif.dogan62@outlook.com,Ankara ,2026-02-20,Kablosuz Kulaklık,Elektronik,4,₺1049.27,kredi karti,Teslim Edildi
+SP-1253,Ahmet Çelik,ahmet.celik6@gmail.com,adana,2026-01-12,Kablosuz Kulaklık,Elektronik,999,965.29,Kredi Kartı ,İptal
+SP-1254,Burak Kaya,burak.kaya14@hotmail.com,ANTALYA,14/03/2026,Yoga Matı,Spor,bir,194.80,Kredi Kartı,iptal
+SP-1255,Elif Yılmaz,elif.yilmaz76@yahoo.com,Izmir,12/04/2026,Powerbank 10000mAh,Elektronik,1,453.44,Kredi Kartı ,
+SP-1256,  Ayşe Arslan ,ayse.arslan29@hotmail.com,Antalaya,06/07/2026,Yoga Matı,SPOR,2,355.34,kredi karti,İade
+SP-1257,Zeynep Arslan,zeynep.arslan66@gmail.com,adana,16/06/2026,python eğitim kitabı,Kitap,1,382.98,Havale/EFT,kargoda
+SP-1258,Can Demir,can.demir56@outlook.com,ANKARA,09/02/2026,Python Eğitim Kitabı,Kitap,1,₺272.12,KK,kargoda
+SP-1259,Ali Öztürk,ali.ozturk42@yahoo.com,İst.,2026-03-13,Powerbank 10000mAh,Elektronik,2,"539,30",kapida odeme,TESLİM EDİLDİ
+SP-1260,Selin Kılıç,selin.kilic87@outlook.com,BURSA,2026-06-26,Python Eğitim Kitabı,Kitap,2,,Kredi Kartı,TESLİM EDİLDİ
+SP-1174,Emre Kılıç,,Bursa ,09-10-26,Python Eğitim Kitabı,Kitap,1,201.12,Kredi Kartı,İptal
+SP-1261,Ahmet Doğan,ahmet.dogan76@yahoo.com,adana,"July 15, 2026",Dumbell Seti,Spor,-1,476.79,KK,Kargoda
+SP-1262,Mehmet Yılmaz,,KONYA ,2026-08-22,Powerbank 10000mAh,Elektronik,1,₺559.36,kapida odeme,kargoda
+SP-1263,Zeynep Şahin,zeynep.sahin92@outlook.com,Antalya,2026-01-18,Telefon Kılıfı,Aksesuar,1,"140,71 TL",havale,kargoda
+SP-1264,Elif Doğan,elif.dogan85@gmail.com,Antalaya,09/06/2026,Powerbank 10000mAh,Elektronik,2,509.34,Kapıda Ödeme,kargoda
+SP-1265,,emre.celik73@,bursa,21/10/2026,Yoga Matı,spor,2,₺200.25,havale,teslim edildi
+SP-1266,Ali Demir,ali.demir76@hotmail.com,IZMIR,,Tost Makinesi,Ev,iki,"1009,07",KK,Teslim Edildi
+SP-1248,ELIF DEMIR,elif.demir60@gmail.com,ankara,01.08.2026,Tost Makinesi,Ev,1,955.99,kredi karti,Teslim Edildi
+SP-1267,Merve Arslan,merve.arslan27@,Izmir,01.03.2026,Roman Kitap,Kitab,1,170.15,havale,İptal
+SP-1268,Mehmet Doğan,,ANTALYA,10.08.2026,Roman Kitap,Kitap,4,71.54,Havale/EFT,teslim edildi
+SP-1269,Deniz Kılıç,deniz.kilic2@gmail.com,İstanbul,26/09/2026,Laptop Çantası,Aksesuvar,2,535.97,Havale/EFT,Teslim Edildi
+SP-1270,Selin Kaya,selin.kaya83@hotmail.com,adana,31.05.2026,Powerbank 10000mAh,Elektronik,2,"334,55",Kapıda Ödeme,iptal
+SP-1271,Ali Demir,ALI.DEMIR34@OUTLOOK.COM,istanbul,13/04/2026,Powerbank 10000mAh,Elektronik,1,410.91,Kredi Kartı ,Kargoda
+SP-1358,Fatma Kılıç,fatma.kilic34@yahoo.com,ADANA,24/06/2026,kahve makinesi,EV,1,,KK,Teslim Edildi
+,Deniz Çelik,DENIZ.CELIK3@YAHOO.COM,ADANA,20.01.2026,Powerbank 10000mAh,Elektronik,1,"313,94 TL",Kredi Kartı ,Teslim Edildi
+SP-1273,Mustafa Öztürk,mustafa.ozturk62@gmail.com,İzmir,"June 5, 2026",Powerbank 10000mAh,Elektronik,1,"516,05 TL",havale,İade
+SP-1274,,burak.sahin50@gmail.com,Izmir,2026-08-13,Telefon Kılıfı,Aksesuar,5,"165,35 TL",havale,İptal
+SP-1275,Elif Doğan,elif.dogan93@gmail.com,Ankara,2026-09-25,Python Eğitim Kitabı,Kitap,1,411.98,Kredi Kartı,İptal
+SP-1276,elif kılıç,elif.kilic40@gmail.com,Ankara,02.02.2026,Kablosuz Kulaklık,Elektronik,bir,632.01,kapida odeme,İptal
+SP-1277,  Zeynep Kaya ,zeynep.kaya6@hotmail.com,istanbul,2026-08-01,Tost Makinesi,EV,1,₺1300.47,kapida odeme,Teslim Edildi
+SP-1278,Emre Demir,emre.demir76@outlook.com,Konya,01-09-26,Kablosuz Kulaklık,Elektronik,iki,"1109,72",Kredi Kartı,Kargoda
+SP-1279,,selin.demir54@gmail.com,ankra,2026-09-29,Python Eğitim Kitabı,Kitap,1,"326,89 TL",Havale/EFT,
+SP-1273,Mustafa Öztürk,mustafa.ozturk62@gmail.com,İzmir,"June 5, 2026",Powerbank 10000mAh,Elektronik,1,"516,05 TL",havale,İade
+SP-1280,Ali Yılmaz,ALI.YILMAZ64@HOTMAIL.COM,İstanbul,2026-07-06,Laptop Çantası,Aksesuvar,1,311.97,KK,kargoda
+SP-1281,Mehmet Yılmaz,mehmet.yilmaz75@outlook.com,adana,"June 16, 2026",Python Eğitim Kitabı,Kitap,1,303.58,Kredi Kartı ,İptal
+SP-1282,Ahmet Öztürk,ahmet.ozturk59@hotmail.com,izmir,07.03.2026,Telefon Kılıfı,Aksesuar,2,101.07,havale,Kargoda
+SP-1283,  Selin Demir ,selin.demir53@yahoo.com,ankra,25-08-26,Tost Makinesi,Ev ,2,,Kredi Kartı,İptal
+SP-1284,Mustafa Yılmaz,mustafa.yilmaz51@yahoo.com,Adana,2026-08-20,kablosuz kulaklık,Elektronik,2,1193.46,kredi karti,Kargoda
+SP-1285,Ahmet Arslan,ahmet.arslan59@yahoo.com,konya,"April 5, 2026",Yoga Matı,Spor,1,198.54,Kredi Kartı,teslim edildi
+SP-1286,  Ali Öztürk ,ali.ozturk88@gmail.com,IZMIR,29/01/2026,Yoga Matı,Spor,2,359.42,Kapıda Ödeme,Kargoda
+SP-1287,Mehmet Doğan,mehmet.dogan70@gmail.com,adana,"October 25, 2026",Powerbank 10000mAh,Elektronik,,"524,30",kapida odeme,İade
+SP-1288,Ali Yılmaz,ali.yilmaz61@outlook.com,IZMIR,03-02-26,powerbank 10000mah,Elektronk,1,449.13,KK,TESLİM EDİLDİ
+SP-1463,,okan.sahin51@gmail.com,KONYA ,26.03.2026,Yoga Matı,Spor,2,₺201.89,kredi karti,Kargoda
+SP-1289,Ali Kaya,ali.kaya38@yahoo.com,antalya,"August 31, 2026",Telefon Kılıfı ,Aksesuvar,4,"154,30",Kapıda Ödeme,Teslim Edildi
+SP-1290,Mustafa Kılıç,mustafa.kilic68@yahoo.com,antalya,2026-06-06,Dumbell Seti,spor,3,859.03,KK,Teslim Edildi
+SP-1291,Selin Demir,SELIN.DEMIR86@HOTMAIL.COM,İst.,2026-06-12,Kahve Makinesi,Ev,5,1556.07,Kapıda Ödeme,Teslim Edildi
+SP-1334,Ayşe Arslan,ayse.arslan91@outlook.com,Adana,2026-08-19,Telefon Kılıfı,Aksesuar,-1,"209,37 TL",havale,TESLİM EDİLDİ
+SP-1292,Elif Doğan,ELIF.DOGAN59@OUTLOOK.COM,ADANA,17.09.2026,Telefon Kılıfı,AKSESUAR,üç,,Kapıda Ödeme,TESLİM EDİLDİ
+SP-1293,,deniz.kaya52@hotmail.com,İstanbul,10/04/2026,Python Eğitim Kitabı,Kitap,1,396.04,kredi karti,Teslim Edildi
+SP-1294,can öztürk,can.ozturk86@outlook.com,ADANA,2026-07-09,Laptop Çantası,Aksesuar,2,"519,76 TL",Kredi Kartı ,
+SP-1295,Deniz Öztürk,deniz.ozturk54@hotmail.com,Antalaya,2026-04-17,python eğitim kitabı,KİTAP,3,249.27,havale,
+SP-1296,  Mustafa Demir ,mustafa.demir49@outlook.com,İstanbul,2026-06-04,Kahve Makinesi,Ev,2,1962.88,Kredi Kartı ,Teslim Edildi
+SP-1297,ayşe çelik,ayse.celik98@outlook.com,İst.,05.07.2026,Roman Kitap,Kitap,4,93.32,Kredi Kartı,kargoda
+SP-1298,Merve Çelik,merve.celik46@,İzmir,02/07/2026,Telefon Kılıfı,AKSESUAR,1,170.51,Kapıda Ödeme,TESLİM EDİLDİ
+SP-1299,Merve Aydın,merve.aydin46hotmail.com,antalya,06.09.2026,Yoga Matı,Spor,2,"231,44",kredi karti,İptal
+SP-1314,OKAN KILIÇ,okan.kilic88@outlook.com,BURSA,02.02.2026,Kablosuz Kulaklık,Elektronik,1,841.70,Havale/EFT,TESLİM EDİLDİ
+SP-1300,Mustafa Arslan,mustafa.arslan47@hotmail.com,antalya,"June 25, 2026",powerbank 10000mah,ELEKTRONİK,üç,346.63,Havale/EFT,İptal
+SP-1060,Elif Kılıç,elif.kilic80@outlook.com,ADANA,2026-08-14,Tost Makinesi,Ev ,4,1193.80,Kredi Kartı,İade
+SP-1301,Ali Demir,ali.demir10@gmail.com,KONYA ,2026-04-11,Laptop Çantası,Aksesuar,1,321.62,kredi karti,iptal
+SP-1302,okan kılıç,okan.kilic19@outlook.com, İzmir,2026-09-14,Laptop Çantası,Aksesuar,1,573.18,havale,Teslim Edildi
+SP-1303,Mehmet Doğan,mehmet.dogan91@yahoo.com,Antalya,24.02.2026,Kablosuz Kulaklık,ELEKTRONİK,1,1180.18,Kredi Kartı ,Kargoda
+SP-1304,Ayşe Doğan,ayse.dogan11@outlook.com,bursa,"June 9, 2026",Telefon Kılıfı,Aksesuar,1,,Kredi Kartı ,Kargoda
+SP-1305,Burak Aydın,,BURSA,2026-02-22,Telefon Kılıfı,Aksesuar,2,₺62.43,kapida odeme,İptal
+SP-1306,Ayşe Şahin,ayse.sahin35@yahoo.com,adana,27/07/2026,Roman Kitap,Kitap,1,164.28,KK,teslim edildi
+SP-1307,Ahmet Kaya,AHMET.KAYA87@OUTLOOK.COM,Antalaya,09/02/2026,Kablosuz Kulaklık,Elektronik,iki,1072.73,Kapıda Ödeme,iptal
+SP-1308,Emre Doğan,emre.dogan16@yahoo.com,konya,2026-08-24,Kahve Makinesi,ev,3,940.64,kapida odeme,TESLİM EDİLDİ
+SP-1309,Elif Kaya,elif.kaya61@hotmail.com,Bursa,2026-07-13,Tost Makinesi,Ev,2,1442.53,Kredi Kartı,Teslim Edildi
+SP-1310,Emre Aydın,emre.aydin85@hotmail.com,Adana,2026-02-13,roman kitap,Kitap,1,82.66,Kredi Kartı ,İade
+SP-1311,Burak Öztürk,burak.ozturk41@yahoo.com,izmir,08/09/2026,Tost Makinesi,ev,üç,1266.24,kapida odeme,İade
+SP-1312,fatma arslan,fatma.arslan74@yahoo.com,Antalaya,2026-02-17,Powerbank 10000mAh,Elektronik,2,"636,15 TL",havale,kargoda
+SP-1313,  Can Çelik ,can.celik66@yahoo.com,ANTALYA,10-01-26,Roman Kitap,Kitap,1,"156,25",kapida odeme,kargoda
+SP-1314,OKAN KILIÇ,okan.kilic88@outlook.com,BURSA,02.02.2026,Kablosuz Kulaklık,Elektronik,1,841.70,Havale/EFT,TESLİM EDİLDİ
+SP-1219,emre şahin,emre.sahin59@gmail.com,ANKARA,09/06/2026,Roman Kitap,Kitap,1,170.26,Kapıda Ödeme,teslim edildi
+SP-1315,Ayşe Demir,ayse.demir56@yahoo.com,İst.,20/05/2026,Laptop Çantası,AKSESUAR,3,265.24,kredi karti,Teslim Edildi
+SP-1316,Zeynep Kılıç,zeynep.kilic85@gmail.com,konya,"March 13, 2026",Yoga Matı,SPOR,4,410.15,kredi karti,iptal
+SP-1317,Emre Aydın,EMRE.AYDIN55@HOTMAIL.COM,Ankara,2026-05-21,Dumbell Seti,Spor,2,982.63,Havale/EFT,İade
+SP-1318,Ali Demir,ali.demir78@gmail.com,ADANA,28-01-26,Dumbell Seti,Spor,1,732.66,kredi karti,iptal
+SP-1319,Can Şahin,,Konya,2026-06-02,Python Eğitim Kitabı,kitap,4,273.23,Kredi Kartı ,Kargoda
+SP-1320,Elif Öztürk,elif.ozturk90@outlook.com,İzmr,2026-10-08,Dumbell Seti ,Spor,4,"902,17",Kredi Kartı,TESLİM EDİLDİ
+SP-1321,Mustafa Şahin,mustafa.sahin99@hotmail.com,adana,2026-06-13,Yoga Matı,Spor,1,244.12,KK,İade
+SP-1322,Mustafa Öztürk,mustafa.ozturk81@hotmail.com,bursa,28-03-26,Tost Makinesi,Ev ,4,946.94,kapida odeme,
+SP-1323,Emre Arslan,emre.arslan35@outlook.com,bursa,2026-04-16,Python Eğitim Kitabı,Kitap,2,208.44,havale,Kargoda
+SP-1324,Ali Şahin,ali.sahin11@gmail.com,Konya,2026-07-23,Tost Makinesi,Ev,1,1196.07,Kapıda Ödeme,iptal
+SP-1325,Okan Şahin,okan.sahin77gmail.com,antalya,2026-06-04,Python Eğitim Kitabı,Kitap,5,"397,97",Kapıda Ödeme,Teslim Edildi
+SP-1326,  Okan Arslan ,okan.arslan41@gmail.com,BURSA,2026-05-24,Telefon Kılıfı,Aksesuar,2,77.03,Kredi Kartı ,iptal
+SP-1327,emre demir,emre.demir20@gmail.com, İstanbul ,2026-03-25,Kahve Makinesi,Ev,2,"2861,98 TL",Kredi Kartı ,Teslim Edildi
+SP-1328,elif arslan,elif.arslan37@hotmail.com,Adana,20/05/2026,Powerbank 10000mAh,Elektronik,,"638,34",kapida odeme,
+SP-1329,okan kaya,okan.kaya88@gmail.com,Antalaya,24/02/2026,Laptop Çantası,Aksesuar,2,672.54,Kredi Kartı,kargoda
+SP-1330,Zeynep Yılmaz,zeynep.yilmaz73@hotmail.com, İstanbul ,2026-05-25,Tost Makinesi,Ev,1,1745.99,kapida odeme,teslim edildi
+SP-1331,Ayşe Yılmaz,,bursa,08/06/2026,Laptop Çantası,Aksesuar,3,,Kredi Kartı ,İade
+SP-1332,Ali Kılıç,,ANTALYA,26/08/2026,Tost Makinesi,Ev,3,1165.38,Kredi Kartı ,teslim edildi
+SP-1333,Ali Demir,ali.demir73@gmail.com,ISTANBUL,2026-09-19,telefon kılıfı,Aksesuar,1,190.02,Kredi Kartı,iptal
+SP-1334,Ayşe Arslan,ayse.arslan91@outlook.com,Adana,2026-08-19,Telefon Kılıfı,Aksesuar,-1,"209,37 TL",havale,TESLİM EDİLDİ
+SP-1335,MERVE KAYA,merve.kaya62@yahoo.com,Konya,2026-09-07,Roman Kitap,KİTAP,,139.47,kredi karti,iptal
+SP-1336,Merve Yılmaz,,konya,31/08/2026,Laptop Çantası,Aksesuar,1,₺722.46,Havale/EFT,kargoda
+SP-1337,FATMA ÇELIK,fatma.celik92@yahoo.com,KONYA ,24/10/2026,Tost Makinesi,Ev,1,"1612,40",Kredi Kartı ,kargoda
+SP-1338,  Fatma Yılmaz ,fatma.yilmaz83@yahoo.com,ISTANBUL,2026-06-27,Kahve Makinesi,Ev,2,"943,75",Kapıda Ödeme,kargoda
+SP-1339,Okan Kılıç,okan.kilic87@outlook.com,Konya,2026-03-24,Python Eğitim Kitabı,Kitap,1,"211,48",kredi karti,TESLİM EDİLDİ
+SP-1340,emre öztürk,emre.ozturk34@outlook.com,Ankara ,2026-09-15,Python Eğitim Kitabı,Kitap,-1,252.88,Kapıda Ödeme,İptal
+SP-1341,Emre Yılmaz,emre.yilmaz86@gmail.com,Bursa,26/02/2026,Kahve Makinesi,Ev,1,1515.23,kredi karti,teslim edildi
+SP-1342,Merve Şahin,MERVE.SAHIN94@GMAIL.COM,Izmir,2026-03-12,Dumbell Seti,Spor,1,"509,92",kredi karti,İptal
+SP-1343,Ali Aydın,,Bursa ,2026-07-29,Roman Kitap,Kitap,2,116.88,kredi karti,Teslim Edildi
+SP-1344,Ayşe Aydın,ayse.aydin5@hotmail.com,İst.,24.09.2026,Dumbell Seti,Spor,3,,Kredi Kartı,iptal
+SP-1345,Merve Çelik,merve.celik70@yahoo.com,KONYA ,27.07.2026,Kahve Makinesi,Ev,1,₺2303.92,havale,Kargoda
+SP-1346,FATMA KAYA,fatma.kaya4@outlook.com,Konya,2026-08-05,Kahve Makinesi,Ev,2,"2169,11",kredi karti,İade
+SP-1347,Elif Çelik,elif.celik75@hotmail.com, İzmir,21/10/2026,Tost Makinesi,Ev,1,₺1510.54,Kapıda Ödeme,İade
+SP-1348,elif kaya,elif.kaya17@yahoo.com,İst.,2026-09-27,Telefon Kılıfı,Aksesuar,999,195.21,Kredi Kartı ,kargoda
+SP-1349,DENIZ ÖZTÜRK,deniz.ozturk91@gmail.com,Bursa,2026-03-22,Telefon Kılıfı,Aksesuar,1,"87,43",Kredi Kartı,Kargoda
+SP-1350,Can Demir,can.demir19@hotmail.com,BURSA,2026-06-06,Powerbank 10000mAh,Elektronik,5,448.59,Kredi Kartı ,teslim edildi
+SP-1351,Selin Çelik,selin.celik78@hotmail.com,Antalaya,2026-08-19,Tost Makinesi,Ev,1,1197.61,Kredi Kartı,Kargoda
+SP-1352,Burak Arslan,burak.arslan99@outlook.com,Istanbul,2026-02-13,Yoga Matı,SPOR,3,343.77,Kredi Kartı,
+SP-1353,Ayşe Doğan,,Antalaya,2026-07-25,Telefon Kılıfı,Aksesuar,1,"242,85",kapida odeme,TESLİM EDİLDİ
+SP-1354,  Ali Kaya ,ALI.KAYA99@GMAIL.COM,Bursa,2026-01-31,Powerbank 10000mAh ,Elektronik,2,691.91,Kapıda Ödeme,Kargoda
+SP-1355,  Ali Öztürk ,ali.ozturk66@yahoo.com,İzmir,2026-08-26,powerbank 10000mah,Elektronik,1,32075.00,kredi karti,İptal
+SP-1356,Fatma Doğan,fatma.dogan27@hotmail.com,ankra,2026-10-03,Telefon Kılıfı,Aksesuar,999,11788.00,Kredi Kartı,kargoda
+SP-1357,Ahmet Arslan,ahmet.arslan81@hotmail.com,antalya,24.03.2026,Yoga Matı,Spor,3,-329.36,kapida odeme,teslim edildi
+SP-1358,Fatma Kılıç,fatma.kilic34@yahoo.com,ADANA,24/06/2026,kahve makinesi,EV,1,,KK,Teslim Edildi
+SP-1359,Mustafa Doğan,mustafa.dogan10@gmail.com,Konya,05/03/2026,Python Eğitim Kitabı,Kitab,2,N/A,Kredi Kartı ,Teslim Edildi
+SP-1360,  Ahmet Şahin ,ahmet.sahin79@outlook.com,Ankara,2026-09-10,kablosuz kulaklık,Elektronik,2,₺1018.82,kapida odeme,İptal
+SP-1361,Ayşe Çelik,ayse.celik87@,ankra,07/03/2026,Tost Makinesi,ev,1,"1250,36 TL",Kredi Kartı ,Teslim Edildi
+SP-1362,Ahmet Öztürk,ahmet.ozturk16@yahoo.com,Antalya,"April 25, 2026",Kablosuz Kulaklık,Elektronk,1,₺1090.39,Havale/EFT,İade
+SP-1363,deniz öztürk,deniz.ozturk81gmail.com,Bursa,"June 21, 2026",Powerbank 10000mAh,Elektronik,1,"666,80",Havale/EFT,
+SP-1364,AYŞE KILIÇ,ayse.kilic8@gmail.com,Konya,2026-03-07,tost makinesi,Ev ,1,1182.38,Kredi Kartı,Kargoda
+SP-1365,Ali Öztürk,ali.ozturk85@gmail.com,Bursa,21/02/2026,Roman Kitap,Kitap,3,82.46,Havale/EFT,teslim edildi
+SP-1366,Okan Kılıç,okan.kilic57@hotmail.com,Konya,07/03/2026,Telefon Kılıfı,Aksesuvar,1,"181,10",havale,TESLİM EDİLDİ
+SP-1367,Zeynep Yılmaz,zeynep.yilmaz72@gmail.com,ankra,14.04.2026,Kahve Makinesi,Ev,-1,₺2248.81,Kapıda Ödeme,kargoda
+SP-1419,Mehmet Kaya,mehmet.kaya49@hotmail.com,ISTANBUL,2026-05-08,Dumbell Seti,Spor,2,987.59,kapida odeme,kargoda
+SP-1368,Selin Çelik,selin.celik64@hotmail.com,ADANA,2026-04-28,Roman Kitap,Kitap,1,112.72,Kredi Kartı,İade
+SP-1369,Zeynep Yılmaz,zeynep.yilmaz81outlook.com,istanbul,2026-05-26,Powerbank 10000mAh,ELEKTRONİK,2,₺443.15,kredi karti,TESLİM EDİLDİ
+SP-1370,  Ahmet Demir ,ahmet.demir59@hotmail.com,İzmir,2026-09-27,Roman Kitap,Kitap,4,,Havale/EFT,teslim edildi
+SP-1371,Fatma Doğan,fatma.dogan6@hotmail.com,Izmir,2026-06-17,Roman Kitap,KİTAP,1,160.27,Kredi Kartı ,
+SP-1372,Emre Kılıç,emre.kilic48@yahoo.com,ankra,11/07/2026,Powerbank 10000mAh,Elektronik,1,366.97,Havale/EFT,Kargoda
+SP-1373,ELIF ŞAHIN,elif.sahin48@outlook.com,Ankara ,01/06/2026,Roman Kitap,Kitap,1,98.42,Kapıda Ödeme,İade
+SP-1374,  Emre Arslan ,emre.arslan10@outlook.com,İzmir,2026-09-20,dumbell seti,Spor,1,591.11,Havale/EFT,İptal
+SP-1375,Zeynep Şahin,zeynep.sahin25@hotmail.com,konya,06-10-26,dumbell seti,Spor,2,₺575.02,Kredi Kartı,İade
+SP-1376,  Elif Doğan ,elif.dogan30@yahoo.com,Bursa ,"February 13, 2026",Telefon Kılıfı,aksesuar,1,224.44,KK,kargoda
+SP-1377,Selin Demir,selin.demir44@hotmail.com,Adana,bilinmiyor,yoga matı,SPOR,1,"433,01",kapida odeme,TESLİM EDİLDİ
+SP-1378,Mustafa Şahin,,ISTANBUL,2026-04-01,roman kitap,Kitab,1,78.28,kredi karti,Kargoda
+SP-1379,Elif Yılmaz,,bursa,05/02/2026,Dumbell Seti,Spor,1,N/A,Havale/EFT,kargoda
+SP-1380,Can Arslan,can.arslan78@hotmail.com,ANTALYA,24.08.2026,yoga matı,Spor,5,"210,51 TL",havale,kargoda
+SP-1381,Mustafa Kılıç,mustafa.kilic50@hotmail.com,İst.,23.01.2026,Telefon Kılıfı,aksesuar,1,,Kredi Kartı ,teslim edildi
+SP-1382,Mustafa Doğan,mustafa.dogan42@yahoo.com,Izmir,2026-01-23,powerbank 10000mah,Elektronik,,698.13,Havale/EFT,kargoda
+SP-1383,Mustafa Yılmaz,mustafa.yilmaz60@yahoo.com,istanbul,"May 5, 2026",Kablosuz Kulaklık,Elektronik,,"637,95",KK,TESLİM EDİLDİ
+SP-1301,Ali Demir,ali.demir10@gmail.com,KONYA ,2026-04-11,Laptop Çantası,Aksesuar,1,321.62,kredi karti,iptal
+SP-1384,ali kaya,ali.kaya35@hotmail.com,Ankara ,18.01.2026,Kahve Makinesi,Ev,1,2605.33,Kredi Kartı,teslim edildi
+SP-1385,ahmet öztürk,ahmet.ozturk54@gmail.com,İzmir,2026-02-02,Laptop Çantası,Aksesuar,1,760.85,Kapıda Ödeme,TESLİM EDİLDİ
+SP-1386,Zeynep Doğan,,İzmir,25.07.2026,laptop çantası,Aksesuar,4,593.57,Kapıda Ödeme,İptal
+SP-1458,MUSTAFA AYDIN,mustafa.aydin16@yahoo.com,Adana,11/10/2026,Kahve Makinesi,EV,1,"1264,42",kredi karti,TESLİM EDİLDİ
+SP-1387,Ahmet Kaya,ahmet.kaya92@hotmail.com,İst.,18/07/2026,Laptop Çantası,Aksesuar,3,476.10,Kredi Kartı ,İade
+SP-1388,Mustafa Doğan,mustafa.dogan16@outlook.com,bursa,10-02-26,Laptop Çantası,AKSESUAR,iki,"526,88",Kredi Kartı ,Teslim Edildi
+SP-1039,Fatma Kılıç,fatma.kilic54@outlook.com,Antalaya,02/01/2026,Kahve Makinesi,EV,0,2616.47,kapida odeme,TESLİM EDİLDİ
+SP-1389,Deniz Aydın,deniz.aydin54@outlook.com,ankara,19/06/2026,Telefon Kılıfı,aksesuar,2,112.84,Kapıda Ödeme,İptal
+SP-1390,mehmet arslan,,ankara,2026-04-15,Kablosuz Kulaklık,Elektronik,1,"498,46",havale,İptal
+SP-1391,Ali Kılıç,ali.kilic47@yahoo.com,Bursa ,2026-09-16,Python Eğitim Kitabı,Kitap,1,412.25,kredi karti,
+SP-1392,Emre Çelik,emre.celik40@yahoo.com,Antalaya,2026-02-06,Tost Makinesi,Ev ,2,1290.92,kapida odeme,İade
+SP-1393,Deniz Aydın,deniz.aydin5@gmail.com,ANTALYA,12.08.2026,Roman Kitap,Kitap,2,"133,64",kapida odeme,kargoda
+SP-1055,ahmet demir,ahmet.demir19@,adana,16.01.2026,Yoga Matı,SPOR,1,"360,81 TL",kredi karti,İade
+SP-1394,Deniz Şahin,deniz.sahin4@hotmail.com,Bursa ,17.03.2026,laptop çantası,aksesuar,4,51275.00,kredi karti,Kargoda
+SP-1395,Can Şahin,can.sahin69@yahoo.com,ADANA,2026-02-15,Roman Kitap,KİTAP,1,-91.56,Kredi Kartı ,Kargoda
+SP-1396,,AHMET.KAYA56@HOTMAIL.COM,ankara,2026-04-12,Powerbank 10000mAh,Elektronik,1,"609,50 TL",Havale/EFT,İptal
+SP-1397,ALI ÖZTÜRK,ali.ozturk38@gmail.com,IZMIR,16.01.2026,Python Eğitim Kitabı,Kitap,2,330.44,Kredi Kartı,Teslim Edildi
+SP-1398,Ayşe Şahin,ayse.sahin35@yahoo.com,Izmir,22/06/2026,Kahve Makinesi,EV,1,272111.00,Kapıda Ödeme,Kargoda
+SP-1399,Emre Kaya,emre.kaya18@gmail.com,Konya,08/05/2026,Kablosuz Kulaklık,Elektronk,2,₺792.69,Kapıda Ödeme,İade
+SP-1400,burak arslan,burak.arslan55@yahoo.com,Konya,21/02/2026,Laptop Çantası,Aksesuar,1,583.72,Kredi Kartı ,Teslim Edildi
+SP-1401,MEHMET ARSLAN,,ADANA,2026-06-17,Powerbank 10000mAh,Elektronik,2,492.87,Kredi Kartı ,kargoda
+SP-1402,Ayşe Aydın,ayse.aydin49@yahoo.com,konya,12.08.2026,Laptop Çantası,Aksesuar,3,N/A,kredi karti,teslim edildi
+SP-1403,selin aydın,selin.aydin8@hotmail.com,Bursa,2026-07-06,Telefon Kılıfı,Aksesuar,5,"222,13",Kredi Kartı ,İptal
+SP-1404,Zeynep Demir,zeynep.demir19@gmail.com,İzmr,05-03-26,Yoga Matı,SPOR,1,401.16,Kapıda Ödeme,iptal
+SP-1405,MEHMET ŞAHIN,mehmet.sahin63@yahoo.com,konya,2026-03-23,Laptop Çantası,Aksesuar,1,"635,22",havale,İade
+SP-1406,Ali Şahin,ali.sahin7@outlook.com,Ankara,2026-08-15,Kahve Makinesi,Ev,1,₺1805.68,kredi karti,İptal
+SP-1407,Burak Demir,burak.demir13@outlook.com,Ankara ,2026-03-02,Roman Kitap,Kitap,1,193.55,kapida odeme,
+SP-1408,Elif Çelik,elif.celik86@gmail.com,KONYA ,15.07.2026,Tost Makinesi,Ev ,2,"1750,01",Kredi Kartı,kargoda
+SP-1409,Selin Kılıç,selin.kilic50@yahoo.com,adana,20.10.2026,tost makinesi,EV,,1227.45,Kredi Kartı ,TESLİM EDİLDİ
+SP-1410,Ayşe Doğan,AYSE.DOGAN27@GMAIL.COM,antalya,2026-01-03,Tost Makinesi,Ev,3,1292.88,Kredi Kartı,İptal
+SP-1411,Ayşe Kaya,ayse.kaya85@gmail.com,İst.,2026-09-23,Kahve Makinesi,Ev,5,,Kapıda Ödeme,kargoda
+SP-1412,  Selin Doğan ,selin.dogan25@hotmail.com,Konya,10/03/2026,Kahve Makinesi,Ev,1,1382.63,KK,Kargoda
+SP-1413,MUSTAFA ARSLAN,mustafa.arslan27@gmail.com,Izmir,"April 9, 2026",Powerbank 10000mAh,Elektronik,2,677.90,kapida odeme,TESLİM EDİLDİ
+SP-1414,Mustafa Yılmaz,mustafa.yilmaz53@gmail.com, İstanbul ,,Tost Makinesi,Ev,1,972.25,kredi karti,teslim edildi
+SP-1415,Emre Kaya,emre.kaya13@outlook.com,Konya,2026-05-19,Telefon Kılıfı,Aksesuar,4,"160,03 TL",kapida odeme,Kargoda
+SP-1416,Elif Kılıç,elif.kilic19@yahoo.com,Izmir,bilinmiyor,Telefon Kılıfı,Aksesuar,2,"109,22",havale,TESLİM EDİLDİ
+SP-1417,Mustafa Doğan,mustafa.dogan41@gmail.com,İstanbul,17-02-26,laptop çantası,Aksesuar,3,417.85,KK,kargoda
+,ELIF ARSLAN,elif.arslan2@hotmail.com,ADANA,2026-08-06,Kahve Makinesi,Ev,2,2475.78,Havale/EFT,Teslim Edildi
+SP-1419,Mehmet Kaya,mehmet.kaya49@hotmail.com,ISTANBUL,2026-05-08,Dumbell Seti,Spor,2,987.59,kapida odeme,kargoda
+SP-1420,Fatma Çelik,fatma.celik63@gmail.com,Antalya,2026-06-02,Kahve Makinesi,Ev,1,2799.17,KK,Teslim Edildi
+SP-1421,Mustafa Kaya,mustafa.kaya48@outlook.com,Ankara,2026-05-18,Python Eğitim Kitabı,Kitab,3,₺181.66,Havale/EFT,Kargoda
+SP-1422,Ayşe Şahin,ayse.sahin21@hotmail.com,adana,02/03/2026,Yoga Matı,Spor,1,,kapida odeme,İade
+SP-1463,,okan.sahin51@gmail.com,KONYA ,26.03.2026,Yoga Matı,Spor,2,₺201.89,kredi karti,Kargoda
+SP-1261,Ahmet Doğan,ahmet.dogan76@yahoo.com,adana,"July 15, 2026",Dumbell Seti,Spor,-1,476.79,KK,Kargoda
+SP-1423,mehmet kaya,mehmet.kaya88@,KONYA ,2026-01-05,Powerbank 10000mAh,Elektronik,1,"617,09",Havale/EFT,İptal
+SP-1424,  Ali Kaya ,ali.kaya91@gmail.com,Antalaya,2026-04-07,Yoga Matı,Spor,1,-448.28,KK,TESLİM EDİLDİ
+SP-1425,Mustafa Yılmaz,mustafa.yilmaz90@hotmail.com,BURSA,19-09-26,tost makinesi,Ev,3,"919,61 TL",Havale/EFT,İade
+SP-1426,  Zeynep Yılmaz ,zeynep.yilmaz61@outlook.com,İst.,10/05/2026,Telefon Kılıfı,Aksesuar,1,₺67.77,Kapıda Ödeme,Teslim Edildi
+SP-1427,  Zeynep Aydın ,zeynep.aydin50@gmail.com,ANKARA,03.03.2026,Tost Makinesi,ev,1,-1281.75,Havale/EFT,İade
+SP-1428,Can Demir,can.demir98@outlook.com,bursa,02/03/2026,kablosuz kulaklık,Elektronik,1,"545,87 TL",KK,Teslim Edildi
+SP-1429,Ali Yılmaz,ALI.YILMAZ64@GMAIL.COM,KONYA ,2026-10-15,Tost Makinesi,Ev,5,"766,87 TL",Kredi Kartı ,TESLİM EDİLDİ
+SP-1430,Can Doğan,can.dogan22hotmail.com,ankara,,Yoga Matı,Spor,1,"241,02",Kredi Kartı,Teslim Edildi
+SP-1449,  Mehmet Kaya ,mehmet.kaya60@gmail.com,bursa,2026-08-27,Yoga Matı,Spor,2,262.75,Kapıda Ödeme,Kargoda
+SP-1431,Burak Aydın,burak.aydin34@hotmail.com,antalya,2026-01-30,tost makinesi,Ev,1,1769.44,kredi karti,iptal
+SP-1432,Deniz Öztürk,deniz.ozturk29@outlook.com,Antalya,22/07/2026,Yoga Matı,Spor,2,411.01,KK,kargoda
+SP-1433,Fatma Kılıç,fatma.kilic23@yahoo.com,Ankara,06/02/2026,Python Eğitim Kitabı,Kitap,1,406.41,Kredi Kartı,TESLİM EDİLDİ
+SP-1434,Ayşe Yılmaz,ayse.yilmaz77@gmail.com, İstanbul ,24.02.2026,Kablosuz Kulaklık,Elektronik,3,,KK,TESLİM EDİLDİ
+SP-1215,Mustafa Çelik,mustafa.celik45@outlook.com,Istanbul,2026-09-09,Telefon Kılıfı ,Aksesuar,1,117.68,Kapıda Ödeme,iptal
+SP-1435,Ali Aydın,ali.aydin16@gmail.com,istanbul,2026-02-22,Python Eğitim Kitabı,Kitap,1,217.08,havale,Teslim Edildi
+SP-1436,Fatma Öztürk,fatma.ozturk37@,İzmr,2026-02-13,Powerbank 10000mAh,Elektronik,5,,havale,TESLİM EDİLDİ
+SP-1437,Selin Çelik,selin.celik34@gmail.com,Konya,2026-03-18,Dumbell Seti,Spor,1,1012.78,havale,kargoda
+SP-1438,Mehmet Kaya,mehmet.kaya55@yahoo.com,bursa,2026-06-20,Dumbell Seti,SPOR,1,"1096,34",kapida odeme,kargoda
+SP-1439,Can Kılıç,can.kilic61@hotmail.com,Istanbul,bilinmiyor,Laptop Çantası,Aksesuar,iki,636.70,Havale/EFT,TESLİM EDİLDİ
+SP-1440,ahmet demir,ahmet.demir55@,İstanbul,2026-02-07,Powerbank 10000mAh,Elektronik,2,684.82,kapida odeme,TESLİM EDİLDİ
+SP-1441,,mehmet.demir53@outlook.com,Adana,2026-05-27,Python Eğitim Kitabı ,Kitap,2,358.45,Kredi Kartı ,TESLİM EDİLDİ
+SP-1442,CAN ÇELIK,can.celik12@yahoo.com,Ankara ,25/07/2026,Tost Makinesi,Ev,2,"1252,06",kapida odeme,teslim edildi
+SP-1443,  Merve Öztürk ,merve.ozturk14@gmail.com,Konya,15/01/2026,Telefon Kılıfı,aksesuar,1,"70,39",Kredi Kartı,iptal
+,Fatma Çelik,fatma.celik6@gmail.com,İzmr,2026-07-02,Powerbank 10000mAh,Elektronik,2,690.67,kredi karti,Kargoda
+SP-1445,Zeynep Öztürk,zeynep.ozturk49@yahoo.com,Konya,24.03.2026,kahve makinesi,Ev ,3,"1132,31",KK,İptal
+SP-1446,Can Doğan,can.dogan44@outlook.com,Konya,21/01/2026,Tost Makinesi,Ev,4,-1416.53,kredi karti,teslim edildi
+SP-1447,Emre Yılmaz,,IZMIR,bilinmiyor,Telefon Kılıfı,AKSESUAR,1,"205,60 TL",Kredi Kartı ,kargoda
+SP-1448,,burak.demir53@hotmail.com,Antalya,10.06.2026,Powerbank 10000mAh,Elektronk,1,688.67,Kredi Kartı,Teslim Edildi
+SP-1449,  Mehmet Kaya ,mehmet.kaya60@gmail.com,bursa,2026-08-27,Yoga Matı,Spor,2,262.75,Kapıda Ödeme,Kargoda
+SP-1450,selin arslan,SELIN.ARSLAN20@YAHOO.COM,Ankara ,2026-01-17,Laptop Çantası,Aksesuar,1,636.26,Kredi Kartı,Kargoda
+SP-1451,  Emre Öztürk ,emre.ozturk11@outlook.com,BURSA,26-09-26,Yoga Matı,spor,1,225.62,Havale/EFT,Kargoda
+SP-1452,Zeynep Öztürk,zeynep.ozturk46@yahoo.com,Antalya,2026-04-12,Python Eğitim Kitabı,kitap,2,294.12,KK,İade
+SP-1453,Elif Aydın,elif.aydin58@hotmail.com,Adana,2026-02-19,Powerbank 10000mAh,elektronik,2,N/A,Kredi Kartı,Kargoda
+SP-1454,ZEYNEP AYDIN,zeynep.aydin64@yahoo.com,Izmir,2026-10-05,Kablosuz Kulaklık,Elektronik,1,"676,46",KK,kargoda
+SP-1455,Can Öztürk,can.ozturk90@gmail.com,KONYA ,2026-02-15,Roman Kitap,Kitap,2,"107,05",Kredi Kartı,teslim edildi
+SP-1456,BURAK ÇELIK,burak.celik61@gmail.com,Konya,31/07/2026,Roman Kitap,Kitap,3,97.54,havale,İade
+SP-1457,ali öztürk,ali.ozturk48@outlook.com,Antalaya,2026-05-04,Laptop Çantası,Aksesuar,-1,"252,29",KK,Teslim Edildi
+SP-1458,MUSTAFA AYDIN,mustafa.aydin16@yahoo.com,Adana,11/10/2026,Kahve Makinesi,EV,1,"1264,42",kredi karti,TESLİM EDİLDİ
+SP-1459,Selin Öztürk,selin.ozturk46@hotmail.com,Ankara,2026-10-02,Kablosuz Kulaklık,Elektronik,1,N/A,Kredi Kartı,iptal
+SP-1460,BURAK KILIÇ,,bursa,17.04.2026,Powerbank 10000mAh,Elektronk,,344.37,Kapıda Ödeme,teslim edildi
+SP-1461,Burak Arslan,,İzmir,2026-09-05,Telefon Kılıfı ,Aksesuar,1,94.16,Kredi Kartı,iptal
+SP-1462,can doğan,,adana,18.05.2026,Telefon Kılıfı,aksesuar,1,101.10,kapida odeme,iptal
+SP-1211,Emre Çelik,emre.celik11@yahoo.com,Bursa,2026-03-16,Dumbell Seti,Spor,2,627.56,Kapıda Ödeme,Kargoda
+SP-1463,,okan.sahin51@gmail.com,KONYA ,26.03.2026,Yoga Matı,Spor,2,₺201.89,kredi karti,Kargoda
+SP-1237,Mustafa Şahin,mustafa.sahin70@hotmail.con,Ankara ,,Tost Makinesi,Ev,5,"868,02",KK,TESLİM EDİLDİ
+SP-1464,Selin Öztürk,selin.ozturk58@hotmail.com,antalya,2026-07-29,Roman Kitap,KİTAP,1,95.96,Kapıda Ödeme,Kargoda
+SP-1465,  Zeynep Demir ,zeynep.demir73@outlook.com,Antalaya,26.05.2026,Dumbell Seti,Spor,üç,485.61,Kapıda Ödeme,teslim edildi
+SP-1312,fatma arslan,fatma.arslan74@yahoo.com,Antalaya,2026-02-17,Powerbank 10000mAh,Elektronik,2,"636,15 TL",havale,kargoda
+SP-1466,Fatma Şahin,FATMA.SAHIN16@YAHOO.COM,Izmir,2026-05-02,Kablosuz Kulaklık,Elektronik,1,₺1052.04,kapida odeme,Teslim Edildi
+SP-1467,ahmet doğan,ahmet.dogan54@outlook.com,konya,"February 10, 2026",Kahve Makinesi,Ev,0,98998.00,kredi karti,kargoda
+SP-1468,MERVE AYDIN,merve.aydin42@yahoo.com,ISTANBUL,"July 8, 2026",Tost Makinesi ,Ev,1,813.02,Kredi Kartı,Teslim Edildi
+SP-1469,  Ali Kaya ,ali.kaya22@hotmail.com,İst.,2026-03-17,Yoga Matı,Spor,2,"248,80",Kredi Kartı ,kargoda
+SP-1470,  Burak Arslan ,burak.arslan38@gmail.com,Konya,16.04.2026,yoga matı,Spor,2,246.57,kapida odeme,İptal
+SP-1471,Fatma Arslan,fatma.arslan41@outlook.com,ADANA,16/09/2026,Powerbank 10000mAh,elektronik,3,"436,18 TL",Havale/EFT,
+SP-1472,Ayşe Çelik,ayse.celik19@yahoo.com,adana,2026-01-09,Roman Kitap ,Kitap,1,,kredi karti,kargoda
+SP-1473,zeynep öztürk,,ADANA,2026-08-05,Laptop Çantası,aksesuar,2,"332,84 TL",Havale/EFT,kargoda
+SP-1474,ayşe şahin,ayse.sahin13@outlook.com,antalya,2026-07-27,Powerbank 10000mAh,Elektronik,1,321.26,havale,kargoda
+SP-1475,Deniz Kılıç,deniz.kilic62@outlook.com,ADANA,11/06/2026,Yoga Matı,Spor,1,370.16,KK,Teslim Edildi
+SP-1476,Ali Kaya,ali.kaya75@gmail.com,ankara,24.01.2026,Telefon Kılıfı,Aksesuar,3,189.05,Kapıda Ödeme,TESLİM EDİLDİ
+SP-1477,Elif Arslan,elif.arslan2@outlook.com,izmir,05.09.2026,Dumbell Seti,SPOR,1,1092.86,Kredi Kartı ,Kargoda
+SP-1478,Ahmet Şahin,ahmet.sahin25@yahoo.com,İzmr,2026-10-06,Tost Makinesi,Ev,5,1515.11,kapida odeme,iptal
+SP-1479,Ali Çelik,ali.celik56@yahoo.com,KONYA ,28-05-26,Laptop Çantası,Aksesuar,2,"272,60",KK,TESLİM EDİLDİ
+,  Ali Arslan ,ali.arslan76@,IZMIR,30.06.2026,yoga matı,Spor,1,"169,38",KK,İade
+SP-1481,ayşe çelik,ayse.celik29@gmail.com, İzmir,2026-07-17,Telefon Kılıfı,Aksesuar,1,"249,22",Kapıda Ödeme,iptal
+SP-1482,Emre Kılıç,,Antalaya,25.08.2026,Telefon Kılıfı,Aksesuar,,"189,83",Kapıda Ödeme,TESLİM EDİLDİ
+SP-1483,Elif Aydın,,Ankara,04.06.2026,Roman Kitap,Kitap,5,130.65,kapida odeme,iptal
+SP-1484,burak yılmaz,burak.yilmaz8@outlook.com,ADANA,19/02/2026,Python Eğitim Kitabı,Kitap,4,"373,80",Kredi Kartı,teslim edildi
+SP-1485,  Deniz Şahin ,deniz.sahin87@hotmail.com, İzmir,"January 4, 2026",Kahve Makinesi,Ev,2,"1231,55",Havale/EFT,TESLİM EDİLDİ
+SP-1486,Fatma Kaya,fatma.kaya39@yahoo.com,ankara,2026-10-07,Python Eğitim Kitabı,Kitab,2,"185,92 TL",Havale/EFT,Teslim Edildi
+SP-1487,MEHMET DOĞAN,mehmet.dogan76@yahoo.com, İzmir,2026-02-24,Kahve Makinesi,Ev,1,"1360,81",Kredi Kartı,teslim edildi
+SP-1488,Burak Kılıç,burak.kilic93@yahoo.com,Ankara ,15.09.2026,Python Eğitim Kitabı,Kitab,4,"190,23 TL",havale,İade
+SP-1489,Emre Çelik,emre.celik78@hotmail.com,Antalya,2026-09-27,Roman Kitap,KİTAP,3,₺78.87,KK,Kargoda
+SP-1490,  Fatma Kaya ,,Ankara,"July 16, 2026",Powerbank 10000mAh,Elektronik,2,499.77,Kapıda Ödeme,teslim edildi
+SP-1491,Selin Yılmaz,selin.yilmaz74@hotmail.con,Bursa,27/05/2026,Telefon Kılıfı,aksesuar,2,"121,02",Havale/EFT,teslim edildi
+SP-1492,ahmet demir,ahmet.demir24@yahoo.con,Ankara ,2026-08-31,Kablosuz Kulaklık,Elektronik,1,719.67,kredi karti,teslim edildi
+SP-1493,  Selin Kaya ,selin.kaya77outlook.com,Konya,09/05/2026,telefon kılıfı,AKSESUAR,,208.65,havale,iptal
+SP-1494,Mustafa Kılıç,mustafa.kilic34gmail.com,Bursa,2026-06-21,kablosuz kulaklık,Elektronik,4,859.46,Kredi Kartı,İade
+SP-1495,Zeynep Kaya,zeynep.kaya17@outlook.com,İstanbul,17-09-26,Roman Kitap,KİTAP,999,147.76,Havale/EFT,İptal
+SP-1496,can kılıç,can.kilic99@yahoo.com,bursa,2026-10-09,Roman Kitap,Kitab,2,,Havale/EFT,İade
+SP-1497,Fatma Kaya,fatma.kaya69@gmail.com,ISTANBUL,2026-05-08,tost makinesi,Ev,1,711.05,Havale/EFT,TESLİM EDİLDİ
+SP-1498,ali demir,ali.demir70@hotmail.com,ADANA,"April 23, 2026",Tost Makinesi,Ev,2,1137.60,kredi karti,İptal
+SP-1499,  Ahmet Aydın ,ahmet.aydin18@hotmail.com,Antalaya,10-07-26,Roman Kitap ,Kitap,2,161.72,Kredi Kartı,kargoda
+SP-1500,  Ali Çelik ,ali.celik79@yahoo.com,Konya,16/08/2026,Tost Makinesi,ev,999,1122.59,Kredi Kartı,iptal
