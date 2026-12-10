@@ -1,0 +1,501 @@
+order_id,customer_name,email,city,order_date,product,category,quantity,unit_price,payment_method,status,email_valid
+SP-1001,Burak Kaya,burak.kaya95@gmail.com,Istanbul,2026-04-22,Wireless Headphones,Electronics,NA,1006.16,Credit Card,Shipped,TRUE
+SP-1002,Emre Demir,NA,Konya,2026-05-16,Novel,Books,1,114.23,Cash on Delivery,NA,FALSE
+SP-1003,Selin Şahin,selin.sahin30@gmail.com,Bursa,2026-07-06,Power Bank 10000mAh,Electronics,1,318.33,Credit Card,Delivered,TRUE
+SP-1004,Mustafa Çelik,mustafa.celik5@outlook.com,Istanbul,2026-10-18,Coffee Machine,Home,1,1405.11,Bank Transfer,Shipped,TRUE
+SP-1005,Deniz Kılıç,NA,Istanbul,NA,Novel,Books,1,186.72,Credit Card,Shipped,FALSE
+SP-1006,NA,burak.kaya21yahoo.com,Adana,2026-05-15,Coffee Machine,Home,3,2627.02,Cash on Delivery,Cancelled,FALSE
+SP-1007,Emre Demir,NA,Izmir,NA,Coffee Machine,Home,4,3093.05,Credit Card,Shipped,FALSE
+SP-1008,Burak Arslan,burak.arslan70@hotmail.com,Bursa,2026-07-11,Coffee Machine,Home,2,1279.79,Bank Transfer,Returned,TRUE
+SP-1009,Ahmet Kaya,ahmet.kaya31@outlook.com,Ankara,2026-10-20,Wireless Headphones,Electronics,4,621.71,Cash on Delivery,Delivered,TRUE
+SP-1451,Emre Öztürk,emre.ozturk11@outlook.com,Bursa,2026-09-26,Yoga Mat,Sports,1,225.62,Bank Transfer,Shipped,TRUE
+SP-1010,Elif Yılmaz,elif.yilmaz25@hotmail.com,Ankara,2026-05-23,Power Bank 10000mAh,Electronics,2,324.25,Credit Card,Delivered,TRUE
+SP-1011,Ayşe Şahin,ayse.sahin22yahoo.com,Bursa,2026-08-21,Phone Case,Accessories,1,137.22,Credit Card,NA,FALSE
+SP-1012,Can Doğan,can.dogan9@hotmail.com,Antalya,2026-01-21,Phone Case,Accessories,2,70.81,Bank Transfer,Cancelled,TRUE
+SP-1123,Okan Yılmaz,okan.yilmaz92@outlook.com,Konya,2026-07-21,Yoga Mat,Sports,1,NA,Credit Card,Shipped,TRUE
+SP-1013,Mustafa Demir,mustafa.demir80@,Ankara,2026-03-09,Yoga Mat,Sports,4,287.17,Credit Card,Delivered,FALSE
+SP-1014,Burak Doğan,burak.dogan14@hotmail.com,Antalya,2026-06-25,Yoga Mat,Sports,1,429.53,Credit Card,Delivered,TRUE
+SP-1471,Fatma Arslan,fatma.arslan41@outlook.com,Adana,2026-09-16,Power Bank 10000mAh,Electronics,3,436.18,Bank Transfer,NA,TRUE
+SP-1015,Ahmet Aydın,NA,Adana,2026-10-07,Phone Case,Accessories,1,181.05,Credit Card,Cancelled,FALSE
+SP-1427,Zeynep Aydın,zeynep.aydin50@gmail.com,Ankara,2026-03-03,Sandwich Press,Home,1,NA,Bank Transfer,Returned,TRUE
+SP-1016,Okan Aydın,okan.aydin53@hotmail.com,Ankara,2026-04-01,Laptop Bag,Accessories,2,625.14,Bank Transfer,Returned,TRUE
+SP-1017,Ali Demir,ali.demir59@outlook.com,Konya,2026-04-25,Power Bank 10000mAh,Electronics,1,453.02,Cash on Delivery,Cancelled,TRUE
+SP-1018,Ahmet Kaya,ahmet.kaya56@outlook.com,Izmir,2026-09-19,Yoga Mat,Sports,5,NA,Cash on Delivery,Cancelled,TRUE
+SP-1019,Selin Aydın,selin.aydin52@outlook.com,Ankara,2026-07-14,Power Bank 10000mAh,Electronics,1,587.9,Cash on Delivery,Delivered,TRUE
+SP-1020,Elif Arslan,elif.arslan95@hotmail.com,Izmir,2026-06-21,Python Textbook,Books,2,342.15,Credit Card,Delivered,TRUE
+SP-1021,Elif Öztürk,elif.ozturk84@gmail.com,Konya,2026-02-24,Sandwich Press,Home,2,NA,Credit Card,Shipped,TRUE
+SP-1022,Elif Demir,elif.demir57@yahoo.com,Antalya,2026-03-23,Python Textbook,Books,5,340.22,Credit Card,Cancelled,TRUE
+SP-1023,Deniz Çelik,deniz.celik30@yahoo.com,Adana,2026-08-01,Laptop Bag,Accessories,1,399.44,Credit Card,Shipped,TRUE
+SP-1024,Merve Kılıç,merve.kilic54@hotmail.com,Izmir,2026-01-15,Novel,Books,4,132.01,Credit Card,Delivered,TRUE
+SP-1025,Burak Öztürk,burak.ozturk59@outlook.com,Bursa,2026-08-04,Phone Case,Accessories,1,224.7,Credit Card,Returned,TRUE
+SP-1026,Emre Yılmaz,emre.yilmaz86@gmail.com,Ankara,2026-05-12,Laptop Bag,Accessories,1,359.65,Credit Card,Delivered,TRUE
+SP-1027,Okan Çelik,NA,Konya,2026-03-03,Sandwich Press,Home,5,1445.08,Cash on Delivery,Returned,FALSE
+SP-1028,Merve Arslan,MERVE.ARSLAN20@YAHOO.COM,Antalya,2026-05-19,Power Bank 10000mAh,Electronics,1,473.41,Credit Card,Cancelled,TRUE
+SP-1029,Ali Arslan,ALI.ARSLAN64@OUTLOOK.COM,Ankara,2026-05-13,Laptop Bag,Accessories,2,662.76,Credit Card,Cancelled,TRUE
+SP-1030,Burak Arslan,burak.arslan40@outlook.com,Antalya,2026-10-09,Python Textbook,Books,1,370.3,Credit Card,Cancelled,TRUE
+SP-1031,Fatma Şahin,fatma.sahin13@hotmail.com,Izmir,2026-01-08,Python Textbook,Books,2,246.36,Credit Card,Cancelled,TRUE
+SP-1032,Ayşe Yılmaz,NA,Istanbul,NA,Sandwich Press,Home,1,1012.77,Cash on Delivery,Cancelled,FALSE
+SP-1033,Selin Kılıç,selin.kilic76@yahoo.com,Antalya,2026-02-20,Sandwich Press,Home,2,948.26,Credit Card,Delivered,TRUE
+SP-1348,Elif Kaya,elif.kaya17@yahoo.com,Istanbul,2026-09-27,Phone Case,Accessories,NA,195.21,Credit Card,Shipped,TRUE
+SP-1034,NA,mustafa.arslan59@gmail.com,Izmir,2026-04-12,Sandwich Press,Home,1,1216.9,Bank Transfer,Delivered,TRUE
+SP-1035,Elif Kaya,NA,Istanbul,2026-06-15,Python Textbook,Books,2,345.28,Credit Card,Delivered,FALSE
+SP-1036,Elif Doğan,elif.dogan63@gmail.com,Bursa,2026-02-23,Python Textbook,Books,1,399.86,Cash on Delivery,Shipped,TRUE
+SP-1037,Ayşe Öztürk,ayse.ozturk7@hotmail.com,Antalya,2026-08-15,Coffee Machine,Home,1,NA,Bank Transfer,Shipped,TRUE
+SP-1038,Deniz Demir,deniz.demir15@yahoo.com,Adana,2026-09-13,Yoga Mat,Sports,NA,315.25,Cash on Delivery,Shipped,TRUE
+SP-1039,Fatma Kılıç,fatma.kilic54@outlook.com,Antalya,2026-01-02,Coffee Machine,Home,NA,2616.47,Cash on Delivery,Delivered,TRUE
+SP-1040,Elif Aydın,elif.aydin53@gmail.com,Bursa,2026-07-15,Laptop Bag,Accessories,1,789.43,Credit Card,Returned,TRUE
+SP-1041,Ahmet Demir,ahmet.demir34@outlook.com,Bursa,2026-06-18,Novel,Books,NA,183.22,Bank Transfer,Shipped,TRUE
+SP-1042,Fatma Kaya,fatma.kaya22@outlook.com,Istanbul,2026-01-29,Novel,Books,3,197.18,Cash on Delivery,Delivered,TRUE
+SP-1043,Selin Şahin,selin.sahin33@gmail.com,Bursa,2026-10-07,Python Textbook,Books,1,399.08,Cash on Delivery,Shipped,TRUE
+SP-1044,Merve Arslan,merve.arslan38@gmail.com,Adana,2026-01-05,Power Bank 10000mAh,Electronics,2,394.88,Cash on Delivery,Shipped,TRUE
+SP-1045,Fatma Şahin,fatma.sahin18@gmail.com,Adana,2026-08-14,Sandwich Press,Home,3,975.69,Cash on Delivery,Shipped,TRUE
+SP-1046,Can Doğan,can.dogan38@outlook.com,Bursa,2026-03-14,Yoga Mat,Sports,1,399.14,Bank Transfer,Shipped,TRUE
+SP-1047,Can Kaya,NA,Ankara,2026-10-15,Python Textbook,Books,2,268.46,Credit Card,Cancelled,FALSE
+SP-1048,Ali Arslan,ali.arslan86@yahoo.com,Adana,2026-08-01,Power Bank 10000mAh,Electronics,NA,338.88,Credit Card,Cancelled,TRUE
+SP-1049,Fatma Aydın,fatma.aydin8@yahoo.com,Istanbul,NA,Power Bank 10000mAh,Electronics,1,692.37,Bank Transfer,Returned,TRUE
+SP-1050,Selin Şahin,selin.sahin19@hotmail.com,Konya,2026-01-14,Laptop Bag,Accessories,1,430.71,Credit Card,Delivered,TRUE
+SP-1051,Deniz Kaya,deniz.kaya29@gmail.com,Konya,2026-06-04,Python Textbook,Books,1,287.59,Credit Card,Shipped,TRUE
+SP-1052,Ayşe Kaya,ayse.kaya71@outlook.com,Antalya,2026-08-21,Dumbbell Set,Sports,1,825.81,Cash on Delivery,Cancelled,TRUE
+SP-1053,Merve Arslan,merve.arslan48@hotmail.com,Bursa,2026-02-13,Novel,Books,1,124.08,Cash on Delivery,Delivered,TRUE
+SP-1054,Merve Yılmaz,merve.yilmaz85@yahoo.com,Istanbul,2026-10-12,Yoga Mat,Sports,1,330.12,Bank Transfer,Delivered,TRUE
+SP-1055,Ahmet Demir,ahmet.demir19@,Adana,2026-01-16,Yoga Mat,Sports,1,360.81,Credit Card,Returned,FALSE
+SP-1056,Okan Yılmaz,okan.yilmaz85@yahoo.com,Bursa,2026-04-21,Phone Case,Accessories,2,89.91,Credit Card,Shipped,TRUE
+SP-1057,NA,ahmet.sahin16@gmail.com,Bursa,2026-07-14,Yoga Mat,Sports,3,433.6,Cash on Delivery,Returned,TRUE
+SP-1406,Ali Şahin,ali.sahin7@outlook.com,Ankara,2026-08-15,Coffee Machine,Home,1,1805.68,Credit Card,Cancelled,TRUE
+SP-1058,Ahmet Arslan,NA,Istanbul,2026-03-29,Power Bank 10000mAh,Electronics,2,644.84,Cash on Delivery,Delivered,FALSE
+SP-1059,Can Kaya,can.kaya10@gmail.com,Ankara,2026-06-28,Novel,Books,2,183.17,Credit Card,Delivered,TRUE
+SP-1060,Elif Kılıç,elif.kilic80@outlook.com,Adana,2026-08-14,Sandwich Press,Home,4,1193.8,Credit Card,Returned,TRUE
+SP-1061,Ahmet Aydın,ahmet.aydin65@yahoo.com,Antalya,2026-01-22,Yoga Mat,Sports,3,173.02,Cash on Delivery,Shipped,TRUE
+SP-1062,Deniz Kaya,deniz.kaya68@hotmail.com,Izmir,2026-06-23,Coffee Machine,Home,1,2386.09,Cash on Delivery,Returned,TRUE
+SP-1063,Ali Çelik,ali.celik45@outlook.com,Adana,2026-03-08,Sandwich Press,Home,1,1660.61,Credit Card,Returned,TRUE
+SP-1064,Burak Öztürk,burak.ozturk99@yahoo.con,Ankara,2026-06-01,Coffee Machine,Home,1,1732.2,Cash on Delivery,Delivered,FALSE
+SP-1065,Mehmet Demir,mehmet.demir57@gmail.com,Adana,2026-08-16,Phone Case,Accessories,3,217.96,Bank Transfer,Cancelled,TRUE
+SP-1066,Zeynep Kılıç,zeynep.kilic21@hotmail.com,Ankara,2026-01-27,Python Textbook,Books,1,290.8,Credit Card,Delivered,TRUE
+SP-1067,Okan Doğan,okan.dogan45@gmail.com,Bursa,2026-05-01,Phone Case,Accessories,1,217.9,Credit Card,Returned,TRUE
+SP-1068,Deniz Demir,NA,Izmir,2026-03-04,Python Textbook,Books,NA,287.66,Bank Transfer,Shipped,FALSE
+SP-1069,Deniz Demir,deniz.demir86@gmail.com,Izmir,2026-09-27,Yoga Mat,Sports,2,NA,Bank Transfer,Shipped,TRUE
+SP-1070,Deniz Yılmaz,NA,Izmir,2026-03-31,Dumbbell Set,Sports,1,951.96,Credit Card,Delivered,FALSE
+SP-1071,Ahmet Çelik,ahmet.celik66@yahoo.com,Antalya,2026-01-19,Laptop Bag,Accessories,NA,274.09,Cash on Delivery,Returned,TRUE
+SP-1072,Deniz Arslan,deniz.arslan67@outlook.com,Adana,2026-08-09,Novel,Books,1,114.07,Cash on Delivery,Delivered,TRUE
+SP-1073,Mehmet Arslan,mehmet.arslan56@outlook.com,Konya,2026-02-08,Dumbbell Set,Sports,2,712.99,Credit Card,Delivered,TRUE
+SP-1074,Ahmet Demir,ahmet.demir5@hotmail.com,Izmir,2026-02-09,Power Bank 10000mAh,Electronics,2,394.4,Cash on Delivery,Cancelled,TRUE
+SP-1075,Okan Doğan,okan.dogan37@yahoo.con,Ankara,2026-08-20,Power Bank 10000mAh,Electronics,1,404.71,Bank Transfer,NA,FALSE
+SP-1269,Deniz Kılıç,deniz.kilic2@gmail.com,Istanbul,2026-09-26,Laptop Bag,Accessories,2,535.97,Bank Transfer,Delivered,TRUE
+SP-1076,Okan Çelik,NA,Ankara,2026-05-02,Phone Case,Accessories,4,195.24,Credit Card,Returned,FALSE
+SP-1077,Ayşe Çelik,NA,Izmir,2026-08-19,Novel,Books,2,NA,Credit Card,Delivered,FALSE
+SP-1078,Merve Kaya,merve.kaya45@outlook.com,Izmir,2026-10-10,Coffee Machine,Home,1,1251.94,Cash on Delivery,Delivered,TRUE
+SP-1079,Merve Kılıç,merve.kilic74@outlook.com,Konya,2026-01-16,Wireless Headphones,Electronics,NA,1068.93,Cash on Delivery,NA,TRUE
+SP-1080,Ali Arslan,ali.arslan44@hotmail.com,Adana,2026-06-26,Power Bank 10000mAh,Electronics,1,575.45,Bank Transfer,Returned,TRUE
+SP-1081,Mehmet Kaya,mehmet.kaya21@outlook.com,Adana,2026-03-23,Wireless Headphones,Electronics,1,667.66,Bank Transfer,Delivered,TRUE
+SP-1082,Fatma Kılıç,fatma.kilic87@yahoo.com,Istanbul,2026-08-09,Dumbbell Set,Sports,1,434.06,Bank Transfer,Shipped,TRUE
+SP-1083,Ayşe Öztürk,NA,Istanbul,2026-06-23,Coffee Machine,Home,2,1935.82,Cash on Delivery,Shipped,FALSE
+SP-1084,Emre Arslan,EMRE.ARSLAN79@OUTLOOK.COM,Antalya,2026-06-03,Coffee Machine,Home,2,1951.07,Credit Card,Cancelled,TRUE
+SP-1085,Mustafa Kılıç,mustafa.kilic61@outlook.com,Konya,2026-10-24,Yoga Mat,Sports,2,389.03,Credit Card,Shipped,TRUE
+SP-1248,Elif Demir,elif.demir60@gmail.com,Ankara,2026-08-01,Sandwich Press,Home,1,955.99,Credit Card,Delivered,TRUE
+SP-1086,Fatma Yılmaz,fatma.yilmaz79@yahoo.com,Adana,2026-03-12,Python Textbook,Books,1,255.29,Cash on Delivery,Shipped,TRUE
+SP-1087,Can Aydın,can.aydin29@outlook.com,Adana,2026-09-08,Yoga Mat,Sports,1,333.02,Cash on Delivery,Cancelled,TRUE
+SP-1088,Merve Aydın,merve.aydin57@outlook.com,Ankara,2026-10-03,Phone Case,Accessories,1,115.19,Bank Transfer,Cancelled,TRUE
+SP-1089,Ahmet Kaya,ahmet.kaya71@hotmail.com,Bursa,2026-04-13,Novel,Books,1,112.94,Credit Card,Delivered,TRUE
+SP-1090,Okan Demir,OKAN.DEMIR51@YAHOO.COM,Adana,2026-05-29,Novel,Books,1,NA,Credit Card,Delivered,TRUE
+SP-1091,Okan Demir,okan.demir59@outlook.com,Istanbul,2026-06-01,Coffee Machine,Home,NA,1976.45,Credit Card,Shipped,TRUE
+SP-1092,Mehmet Demir,mehmet.demir97@outlook.com,Izmir,2026-10-21,Python Textbook,Books,1,257.66,Bank Transfer,Cancelled,TRUE
+SP-1093,Deniz Kaya,deniz.kaya59@outlook.com,Antalya,2026-10-03,Yoga Mat,Sports,1,260.26,Credit Card,Delivered,TRUE
+SP-1094,Ahmet Doğan,ahmet.dogan57@gmail.com,Adana,2026-02-16,Coffee Machine,Home,2,1364.96,Bank Transfer,Shipped,TRUE
+SP-1095,Deniz Yılmaz,deniz.yilmaz55@outlook.com,Antalya,2026-02-05,Novel,Books,1,NA,Credit Card,Delivered,TRUE
+SP-1096,Merve Öztürk,MERVE.OZTURK45@GMAIL.COM,Antalya,2026-03-07,Novel,Books,5,80.43,Cash on Delivery,Cancelled,TRUE
+SP-1097,Merve Şahin,merve.sahin98gmail.com,Adana,2026-01-09,Laptop Bag,Accessories,1,503.34,Bank Transfer,Delivered,FALSE
+SP-1098,Can Şahin,can.sahin74@outlook.com,Konya,2026-06-14,Wireless Headphones,Electronics,5,555.1,Credit Card,Cancelled,TRUE
+SP-1099,Burak Öztürk,burak.ozturk68@outlook.com,Bursa,2026-07-12,Coffee Machine,Home,5,2039.93,Cash on Delivery,Delivered,TRUE
+SP-1100,Can Doğan,NA,Adana,2026-01-27,Phone Case,Accessories,1,NA,Bank Transfer,Cancelled,FALSE
+SP-1101,Okan Yılmaz,okan.yilmaz62@hotmail.com,Adana,2026-05-03,Laptop Bag,Accessories,NA,765.44,Credit Card,Returned,TRUE
+SP-1102,Elif Kaya,elif.kaya6@hotmail.com,Istanbul,2026-10-27,Python Textbook,Books,1,362.79,Cash on Delivery,Shipped,TRUE
+SP-1103,Ali Arslan,ALI.ARSLAN70@YAHOO.COM,Antalya,2026-01-31,Python Textbook,Books,2,290.6,Bank Transfer,Delivered,TRUE
+NA,Ayşe Demir,ayse.demir79@yahoo.com,Istanbul,2026-10-10,Wireless Headphones,Electronics,NA,614.04,Cash on Delivery,Cancelled,TRUE
+SP-1105,Emre Demir,emre.demir33@outlook.com,Bursa,2026-07-27,Power Bank 10000mAh,Electronics,2,667.22,Credit Card,Delivered,TRUE
+SP-1106,Ahmet Yılmaz,ahmet.yilmaz13@gmail.com,Konya,2026-10-18,Phone Case,Accessories,3,75.71,Cash on Delivery,Cancelled,TRUE
+SP-1107,Ahmet Şahin,ahmet.sahin39@hotmail.com,Antalya,2026-07-19,Sandwich Press,Home,3,858.61,Credit Card,Delivered,TRUE
+SP-1108,Zeynep Kılıç,zeynep.kilic35@yahoo.com,Izmir,2026-07-12,Sandwich Press,Home,1,1750.34,Credit Card,Cancelled,TRUE
+SP-1109,Mustafa Demir,NA,Istanbul,2026-08-18,Novel,Books,3,111.17,Cash on Delivery,Delivered,FALSE
+SP-1389,Deniz Aydın,deniz.aydin54@outlook.com,Ankara,2026-06-19,Phone Case,Accessories,2,112.84,Cash on Delivery,Cancelled,TRUE
+SP-1110,Ahmet Çelik,ahmet.celik32@hotmail.com,Ankara,2026-06-04,Novel,Books,1,120.41,Bank Transfer,Shipped,TRUE
+SP-1385,Ahmet Öztürk,ahmet.ozturk54@gmail.com,Izmir,2026-02-02,Laptop Bag,Accessories,1,760.85,Cash on Delivery,Delivered,TRUE
+SP-1111,Fatma Arslan,fatma.arslan51@outlook.com,Bursa,2026-06-18,Sandwich Press,Home,NA,NA,Bank Transfer,Delivered,TRUE
+SP-1112,Elif Aydın,elif.aydin63@hotmail.com,Izmir,2026-07-21,Phone Case,Accessories,5,243.27,Credit Card,Delivered,TRUE
+SP-1113,Emre Çelik,emre.celik82@outlook.com,Adana,2026-08-05,Power Bank 10000mAh,Electronics,3,627.59,Cash on Delivery,NA,TRUE
+SP-1114,Can Yılmaz,can.yilmaz14@hotmail.com,Izmir,2026-01-23,Dumbbell Set,Sports,3,891.14,Credit Card,NA,TRUE
+SP-1115,Ayşe Çelik,ayse.celik58@outlook.com,Konya,2026-09-14,Laptop Bag,Accessories,2,530.87,Cash on Delivery,Delivered,TRUE
+SP-1116,Ali Aydın,ali.aydin93@yahoo.com,Izmir,2026-02-28,Python Textbook,Books,2,368.22,Cash on Delivery,Cancelled,TRUE
+SP-1117,Elif Şahin,elif.sahin95@hotmail.com,Bursa,2026-04-20,Novel,Books,1,151.87,Credit Card,Returned,TRUE
+SP-1118,Can Aydın,can.aydin59@hotmail.com,Adana,2026-02-13,Sandwich Press,Home,NA,1127.5,Credit Card,Returned,TRUE
+SP-1119,Selin Öztürk,selin.ozturk23@hotmail.com,Ankara,2026-08-19,Novel,Books,2,94.15,Credit Card,Cancelled,TRUE
+SP-1120,Mustafa Arslan,mustafa.arslan98@hotmail.com,Izmir,2026-05-28,Novel,Books,1,162.32,Cash on Delivery,Delivered,TRUE
+SP-1121,Can Yılmaz,can.yilmaz97@hotmail.com,Istanbul,2026-06-28,Python Textbook,Books,NA,311.12,Cash on Delivery,Delivered,TRUE
+SP-1122,Merve Kılıç,merve.kilic8@outlook.com,Antalya,2026-06-15,Novel,Books,1,91.58,Cash on Delivery,NA,TRUE
+SP-1124,Mustafa Doğan,mustafa.dogan75@gmail.com,Konya,2026-08-23,Yoga Mat,Sports,4,358.41,Credit Card,Shipped,TRUE
+SP-1125,Ali Aydın,ali.aydin44gmail.com,Adana,NA,Yoga Mat,Sports,2,NA,Bank Transfer,NA,FALSE
+SP-1126,Mehmet Çelik,mehmet.celik22@gmail.com,Izmir,2026-04-30,Power Bank 10000mAh,Electronics,1,561.84,Credit Card,Cancelled,TRUE
+SP-1127,Ahmet Yılmaz,ahmet.yilmaz10@hotmail.com,Adana,NA,Dumbbell Set,Sports,5,971.98,Credit Card,Delivered,TRUE
+SP-1128,Selin Demir,selin.demir79@yahoo.com,Istanbul,2026-03-13,Python Textbook,Books,1,264.29,Credit Card,NA,TRUE
+SP-1129,Fatma Doğan,fatma.dogan85@outlook.con,Antalya,2026-07-20,Sandwich Press,Home,2,1360.01,Credit Card,Shipped,FALSE
+SP-1130,Can Yılmaz,can.yilmaz47@hotmail.com,Konya,2026-10-28,Dumbbell Set,Sports,1,1053.75,Cash on Delivery,Shipped,TRUE
+SP-1131,Mustafa Öztürk,mustafa.ozturk11@hotmail.com,Ankara,2026-07-20,Power Bank 10000mAh,Electronics,2,556.21,Credit Card,Cancelled,TRUE
+SP-1132,Fatma Kaya,NA,Adana,2026-01-06,Novel,Books,NA,85.08,Bank Transfer,Delivered,FALSE
+SP-1133,Deniz Kaya,deniz.kaya74@gmail.com,Antalya,2026-09-13,Wireless Headphones,Electronics,1,701.26,Credit Card,Delivered,TRUE
+SP-1134,Fatma Yılmaz,fatma.yilmaz5@yahoo.com,Ankara,2026-06-13,Python Textbook,Books,4,267.35,Credit Card,Delivered,TRUE
+SP-1413,Mustafa Arslan,mustafa.arslan27@gmail.com,Izmir,2026-04-09,Power Bank 10000mAh,Electronics,2,677.9,Cash on Delivery,Delivered,TRUE
+SP-1135,Mustafa Kaya,mustafa.kaya59@gmail.com,Izmir,2026-06-05,Python Textbook,Books,3,387.85,Bank Transfer,NA,TRUE
+SP-1136,Mehmet Yılmaz,mehmet.yilmaz2outlook.com,Adana,2026-06-07,Novel,Books,2,73.11,Bank Transfer,NA,FALSE
+SP-1137,Okan Doğan,okan.dogan13@hotmail.com,Bursa,2026-10-18,Novel,Books,1,161.11,Credit Card,Shipped,TRUE
+SP-1138,Fatma Demir,fatma.demir16@outlook.com,Ankara,2026-08-26,Sandwich Press,Home,1,819.87,Cash on Delivery,Cancelled,TRUE
+SP-1139,NA,mehmet.kaya23@gmail.com,Konya,2026-10-09,Laptop Bag,Accessories,NA,782.62,Cash on Delivery,Delivered,TRUE
+SP-1140,Burak Kaya,burak.kaya26@yahoo.com,Istanbul,2026-06-19,Sandwich Press,Home,NA,1344.73,Cash on Delivery,Shipped,TRUE
+SP-1141,Mehmet Aydın,mehmet.aydin79@hotmail.com,Bursa,2026-10-09,Laptop Bag,Accessories,1,749.57,Bank Transfer,Shipped,TRUE
+SP-1142,Burak Doğan,burak.dogan63@outlook.com,Antalya,2026-05-19,Wireless Headphones,Electronics,3,1192.05,Cash on Delivery,Cancelled,TRUE
+SP-1143,Emre Kılıç,emre.kilic95@gmail.com,Ankara,2026-07-18,Laptop Bag,Accessories,1,785.69,Credit Card,Returned,TRUE
+NA,Selin Şahin,selin.sahin78hotmail.com,Bursa,2026-04-14,Python Textbook,Books,NA,310.11,Credit Card,Returned,FALSE
+SP-1145,Emre Kaya,emre.kaya51@gmail.com,Izmir,2026-03-22,Coffee Machine,Home,5,2879.54,Cash on Delivery,Returned,TRUE
+SP-1146,Fatma Kılıç,fatma.kilic1@yahoo.com,Konya,2026-01-17,Phone Case,Accessories,2,131.89,Bank Transfer,Delivered,TRUE
+SP-1147,Zeynep Aydın,zeynep.aydin94@outlook.com,Izmir,2026-02-04,Phone Case,Accessories,5,180.88,Cash on Delivery,Shipped,TRUE
+SP-1148,Zeynep Doğan,ZEYNEP.DOGAN88@HOTMAIL.COM,Istanbul,2026-01-18,Novel,Books,1,83.19,Credit Card,Shipped,TRUE
+SP-1149,Zeynep Kılıç,ZEYNEP.KILIC78@YAHOO.COM,Istanbul,2026-04-08,Sandwich Press,Home,2,1682.55,Credit Card,Cancelled,TRUE
+SP-1150,Mehmet Yılmaz,NA,Ankara,2026-05-30,Dumbbell Set,Sports,1,402.67,Cash on Delivery,Shipped,FALSE
+SP-1151,Mehmet Aydın,mehmet.aydin29@outlook.com,Ankara,2026-02-19,Novel,Books,1,118.02,Cash on Delivery,Cancelled,TRUE
+SP-1152,Can Arslan,can.arslan92@gmail.com,Antalya,2026-03-17,Sandwich Press,Home,NA,1669.82,Cash on Delivery,NA,TRUE
+SP-1153,Fatma Demir,fatma.demir50@yahoo.com,Konya,2026-08-23,Sandwich Press,Home,4,983.67,Credit Card,Shipped,TRUE
+SP-1154,Okan Kaya,okan.kaya53@outlook.com,Bursa,2026-08-31,Sandwich Press,Home,3,1557.5,Bank Transfer,Shipped,TRUE
+SP-1155,NA,ahmet.arslan36@yahoo.com,Adana,2026-04-27,Yoga Mat,Sports,1,419.11,Bank Transfer,Shipped,TRUE
+SP-1156,Okan Öztürk,okan.ozturk21@gmail.com,Antalya,2026-09-26,Python Textbook,Books,3,362.28,Cash on Delivery,Cancelled,TRUE
+SP-1157,Deniz Şahin,deniz.sahin88@gmail.com,Bursa,2026-04-01,Yoga Mat,Sports,1,260.51,Credit Card,Cancelled,TRUE
+SP-1158,Merve Kılıç,merve.kilic53@gmail.com,Konya,2026-08-31,Laptop Bag,Accessories,2,721.41,Bank Transfer,Cancelled,TRUE
+SP-1159,Mustafa Öztürk,mustafa.ozturk80@yahoo.com,Istanbul,2026-07-11,Dumbbell Set,Sports,1,721.3,Cash on Delivery,Shipped,TRUE
+SP-1160,Merve Çelik,merve.celik67@hotmail.com,Konya,2026-07-26,Yoga Mat,Sports,5,346.84,Credit Card,Cancelled,TRUE
+SP-1161,Selin Kılıç,selin.kilic61@outlook.com,Konya,2026-10-13,Laptop Bag,Accessories,2,438.74,Bank Transfer,Delivered,TRUE
+SP-1382,Mustafa Doğan,mustafa.dogan42@yahoo.com,Izmir,2026-01-23,Power Bank 10000mAh,Electronics,NA,698.13,Bank Transfer,Shipped,TRUE
+SP-1162,Zeynep Şahin,zeynep.sahin60@gmail.com,Konya,2026-10-25,Yoga Mat,Sports,4,276.14,Credit Card,Delivered,TRUE
+SP-1163,Merve Demir,merve.demir59@hotmail.com,Adana,2026-02-11,Phone Case,Accessories,1,248.55,Credit Card,Delivered,TRUE
+SP-1164,Selin Demir,selin.demir55@yahoo.com,Bursa,2026-01-20,Python Textbook,Books,NA,368.45,Bank Transfer,Cancelled,TRUE
+SP-1165,Fatma Aydın,fatma.aydin6@outlook.com,Bursa,2026-09-26,Yoga Mat,Sports,1,NA,Cash on Delivery,Returned,TRUE
+SP-1166,Ahmet Şahin,ahmet.sahin22@gmail.com,Adana,2026-07-12,Laptop Bag,Accessories,1,649.94,Credit Card,Delivered,TRUE
+SP-1167,Deniz Kaya,deniz.kaya27@gmail.com,Adana,2026-09-24,Novel,Books,1,127.76,Bank Transfer,Delivered,TRUE
+SP-1168,Selin Şahin,selin.sahin21@gmail.com,Ankara,2026-09-04,Yoga Mat,Sports,5,399.45,Credit Card,Delivered,TRUE
+SP-1169,Emre Doğan,emre.dogan38@outlook.com,Istanbul,2026-01-21,Power Bank 10000mAh,Electronics,1,NA,Credit Card,Delivered,TRUE
+SP-1170,Merve Demir,merve.demir94@gmail.com,Izmir,2026-07-25,Phone Case,Accessories,4,122.45,Credit Card,Shipped,TRUE
+SP-1171,Mehmet Yılmaz,mehmet.yilmaz57@hotmail.com,Konya,2026-01-15,Phone Case,Accessories,4,79.71,Credit Card,Shipped,TRUE
+SP-1172,Ayşe Çelik,ayse.celik93@hotmail.com,Adana,2026-09-23,Dumbbell Set,Sports,3,408.65,Cash on Delivery,Cancelled,TRUE
+SP-1173,Mehmet Doğan,mehmet.dogan64@,Bursa,2026-06-19,Sandwich Press,Home,2,760.02,Credit Card,Shipped,FALSE
+SP-1174,Emre Kılıç,NA,Bursa,2026-10-09,Python Textbook,Books,1,201.12,Credit Card,Cancelled,FALSE
+SP-1175,Merve Şahin,NA,Konya,2026-01-02,Python Textbook,Books,3,259.67,Cash on Delivery,Delivered,FALSE
+SP-1176,Ayşe Çelik,NA,Bursa,2026-03-05,Sandwich Press,Home,1,915.51,Credit Card,NA,FALSE
+SP-1177,Can Öztürk,can.ozturk75@hotmail.com,Ankara,2026-06-14,Sandwich Press,Home,2,1231.23,Bank Transfer,Cancelled,TRUE
+SP-1178,NA,elif.demir90@outlook.com,Antalya,2026-04-13,Phone Case,Accessories,2,138.42,Credit Card,Delivered,TRUE
+SP-1179,Selin Kılıç,selin.kilic55@gmail.com,Istanbul,2026-01-28,Novel,Books,4,157.65,Bank Transfer,Cancelled,TRUE
+SP-1180,Fatma Doğan,fatma.dogan72@hotmail.com,Antalya,2026-09-19,Wireless Headphones,Electronics,1,719.01,Cash on Delivery,Shipped,TRUE
+SP-1181,Can Yılmaz,can.yilmaz57@hotmail.com,Adana,2026-07-08,Wireless Headphones,Electronics,1,NA,Credit Card,Cancelled,TRUE
+SP-1182,Mehmet Demir,mehmet.demir21outlook.com,Bursa,2026-03-21,Coffee Machine,Home,1,1174.51,Credit Card,Cancelled,FALSE
+SP-1183,Emre Aydın,NA,Ankara,2026-06-19,Coffee Machine,Home,NA,1405.91,Bank Transfer,Delivered,FALSE
+SP-1184,Ahmet Aydın,ahmet.aydin37@gmail.com,Konya,2026-09-21,Novel,Books,4,NA,Credit Card,Cancelled,TRUE
+SP-1185,Emre Doğan,emre.dogan88@yahoo.com,Ankara,2026-08-11,Coffee Machine,Home,1,916.86,Credit Card,Shipped,TRUE
+SP-1186,Emre Çelik,emre.celik58@yahoo.com,Istanbul,2026-03-02,Coffee Machine,Home,3,1062.02,Credit Card,Delivered,TRUE
+SP-1187,Ali Çelik,ali.celik85@gmail.com,Antalya,2026-07-20,Sandwich Press,Home,3,795.16,Credit Card,Cancelled,TRUE
+SP-1188,Ayşe Yılmaz,ayse.yilmaz27@outlook.com,Adana,2026-03-14,Wireless Headphones,Electronics,1,879.54,Bank Transfer,Delivered,TRUE
+SP-1189,Burak Kaya,NA,Antalya,2026-04-10,Yoga Mat,Sports,2,NA,Credit Card,Delivered,FALSE
+SP-1190,Ahmet Aydın,ahmet.aydin47@hotmail.com,Izmir,2026-08-25,Laptop Bag,Accessories,2,682.11,Bank Transfer,Delivered,TRUE
+SP-1191,Ali Kaya,ali.kaya75@yahoo.com,Ankara,2026-10-10,Power Bank 10000mAh,Electronics,3,656.84,Cash on Delivery,Cancelled,TRUE
+SP-1192,Zeynep Doğan,zeynep.dogan22@hotmail.com,Ankara,2026-10-17,Wireless Headphones,Electronics,3,947.01,Credit Card,Returned,TRUE
+SP-1193,Ali Aydın,ali.aydin61@yahoo.com,Istanbul,2026-06-15,Laptop Bag,Accessories,1,273.54,Credit Card,Delivered,TRUE
+NA,Can Çelik,can.celik45@yahoo.com,Antalya,2026-03-13,Novel,Books,1,196.45,Credit Card,Delivered,TRUE
+SP-1195,Burak Şahin,burak.sahin27@hotmail.com,Bursa,2026-01-23,Novel,Books,2,NA,Cash on Delivery,Delivered,TRUE
+SP-1196,Selin Kılıç,selin.kilic28@yahoo.com,Bursa,2026-03-29,Wireless Headphones,Electronics,2,1108.88,Credit Card,Delivered,TRUE
+SP-1197,Selin Kılıç,selin.kilic65@yahoo.com,Antalya,2026-09-01,Power Bank 10000mAh,Electronics,NA,391.93,Credit Card,Delivered,TRUE
+SP-1198,Okan Öztürk,okan.ozturk62@yahoo.com,Konya,2026-10-22,Coffee Machine,Home,4,1867.57,Bank Transfer,Delivered,TRUE
+SP-1199,Fatma Yılmaz,fatma.yilmaz41@yahoo.com,Ankara,2026-10-27,Wireless Headphones,Electronics,1,883.49,Credit Card,NA,TRUE
+SP-1200,Mehmet Aydın,mehmet.aydin91@yahoo.com,Konya,2026-03-02,Coffee Machine,Home,1,2176.3,Credit Card,Cancelled,TRUE
+SP-1201,Mehmet Öztürk,mehmet.ozturk12@gmail.com,Izmir,2026-01-20,Wireless Headphones,Electronics,3,1053.28,Credit Card,Cancelled,TRUE
+SP-1202,Burak Arslan,burak.arslan25@gmail.com,Antalya,NA,Python Textbook,Books,3,182.57,Cash on Delivery,Delivered,TRUE
+SP-1203,Mustafa Kılıç,mustafa.kilic37@outlook.com,Konya,2026-04-10,Laptop Bag,Accessories,NA,534.76,Credit Card,Delivered,TRUE
+SP-1204,Emre Doğan,emre.dogan49@yahoo.com,Konya,2026-08-23,Yoga Mat,Sports,3,412.83,Bank Transfer,Cancelled,TRUE
+SP-1205,Burak Şahin,burak.sahin34@hotmail.com,Bursa,2026-06-25,Dumbbell Set,Sports,1,688.7,Bank Transfer,Cancelled,TRUE
+SP-1206,Elif Şahin,ELIF.SAHIN32@OUTLOOK.COM,Istanbul,2026-02-10,Laptop Bag,Accessories,4,654.49,Bank Transfer,Delivered,TRUE
+SP-1207,Elif Demir,elif.demir55@yahoo.com,Istanbul,2026-07-21,Coffee Machine,Home,1,1544.61,Bank Transfer,Shipped,TRUE
+SP-1208,Mustafa Kılıç,mustafa.kilic31@outlook.com,Antalya,2026-04-05,Power Bank 10000mAh,Electronics,2,430.17,Bank Transfer,Shipped,TRUE
+SP-1209,Merve Kaya,merve.kaya95@hotmail.com,Istanbul,2026-09-13,Yoga Mat,Sports,2,391.23,Cash on Delivery,Cancelled,TRUE
+SP-1210,Ayşe Demir,ayse.demir96@outlook.com,Izmir,2026-05-12,Wireless Headphones,Electronics,1,611.6,Credit Card,NA,TRUE
+SP-1211,Emre Çelik,emre.celik11@yahoo.com,Bursa,2026-03-16,Dumbbell Set,Sports,2,627.56,Cash on Delivery,Shipped,TRUE
+SP-1212,Zeynep Çelik,zeynep.celik47@yahoo.com,Ankara,2026-03-06,Yoga Mat,Sports,1,331.62,Credit Card,Delivered,TRUE
+SP-1213,Okan Arslan,okan.arslan14@outlook.com,Istanbul,2026-07-19,Coffee Machine,Home,3,1023.8,Cash on Delivery,Delivered,TRUE
+SP-1214,Merve Arslan,merve.arslan90@hotmail.com,Bursa,2026-10-16,Python Textbook,Books,2,414,Cash on Delivery,Shipped,TRUE
+SP-1215,Mustafa Çelik,mustafa.celik45@outlook.com,Istanbul,2026-09-09,Phone Case,Accessories,1,117.68,Cash on Delivery,Cancelled,TRUE
+SP-1216,Fatma Öztürk,fatma.ozturk49@hotmail.com,Bursa,2026-09-22,Coffee Machine,Home,1,1905.34,Credit Card,Cancelled,TRUE
+SP-1217,Mehmet Çelik,mehmet.celik25outlook.com,Istanbul,2026-01-12,Power Bank 10000mAh,Electronics,2,554.76,Bank Transfer,Delivered,FALSE
+SP-1218,Zeynep Öztürk,NA,Konya,2026-01-29,Yoga Mat,Sports,1,385.72,Credit Card,Cancelled,FALSE
+SP-1219,Emre Şahin,emre.sahin59@gmail.com,Ankara,2026-06-09,Novel,Books,1,170.26,Cash on Delivery,Delivered,TRUE
+NA,Okan Yılmaz,okan.yilmaz36@gmail.com,Ankara,2026-01-22,Laptop Bag,Accessories,1,785.3,Cash on Delivery,Delivered,TRUE
+SP-1221,Okan Yılmaz,okan.yilmaz63@hotmail.com,Antalya,2026-06-27,Wireless Headphones,Electronics,1,716.64,Credit Card,Returned,TRUE
+SP-1222,Can Çelik,can.celik94@yahoo.com,Konya,2026-10-11,Coffee Machine,Home,1,2503.19,Credit Card,Shipped,TRUE
+SP-1223,Okan Yılmaz,OKAN.YILMAZ85@YAHOO.COM,Adana,2026-10-10,Sandwich Press,Home,3,1642.51,Credit Card,Delivered,TRUE
+SP-1224,Fatma Kaya,fatma.kaya63outlook.com,Ankara,2026-02-06,Python Textbook,Books,1,225.99,Cash on Delivery,Shipped,FALSE
+SP-1225,Merve Aydın,merve.aydin39@gmail.com,Antalya,2026-04-29,Wireless Headphones,Electronics,NA,1067.73,Cash on Delivery,Delivered,TRUE
+SP-1226,Burak Arslan,burak.arslan44@hotmail.com,Antalya,2026-06-30,Novel,Books,1,184.77,Bank Transfer,Shipped,TRUE
+SP-1227,Selin Doğan,selin.dogan58@yahoo.com,Istanbul,2026-05-26,Laptop Bag,Accessories,2,456.28,Bank Transfer,Cancelled,TRUE
+SP-1228,Okan Doğan,NA,Izmir,2026-05-08,Coffee Machine,Home,4,2179.54,Credit Card,Cancelled,FALSE
+SP-1229,Mehmet Arslan,mehmet.arslan74@,Istanbul,2026-06-21,Sandwich Press,Home,1,1601.47,Credit Card,Cancelled,FALSE
+SP-1230,Burak Öztürk,BURAK.OZTURK65@HOTMAIL.COM,Adana,2026-07-21,Wireless Headphones,Electronics,1,678.59,Cash on Delivery,Shipped,TRUE
+SP-1231,Ayşe Arslan,ayse.arslan56@hotmail.com,Bursa,2026-09-07,Sandwich Press,Home,2,1519.85,Credit Card,Cancelled,TRUE
+SP-1232,Ayşe Öztürk,AYSE.OZTURK99@OUTLOOK.COM,Izmir,2026-08-15,Novel,Books,1,117.48,Credit Card,Returned,TRUE
+SP-1233,Deniz Yılmaz,deniz.yilmaz2@outlook.com,Istanbul,2026-08-30,Laptop Bag,Accessories,4,771.92,Credit Card,Cancelled,TRUE
+SP-1234,Deniz Yılmaz,deniz.yilmaz37@hotmail.com,Antalya,2026-08-27,Novel,Books,NA,145.79,Cash on Delivery,Cancelled,TRUE
+SP-1235,Fatma Öztürk,FATMA.OZTURK69@GMAIL.COM,Antalya,2026-10-15,Coffee Machine,Home,1,3146.21,Credit Card,Cancelled,TRUE
+SP-1236,Zeynep Aydın,zeynep.aydin8@outlook.com,Konya,2026-10-12,Dumbbell Set,Sports,1,837.66,Bank Transfer,Delivered,TRUE
+SP-1237,Mustafa Şahin,mustafa.sahin70@hotmail.con,Ankara,NA,Sandwich Press,Home,5,868.02,Credit Card,Delivered,FALSE
+SP-1238,Zeynep Kaya,zeynep.kaya19@gmail.com,Bursa,2026-06-05,Coffee Machine,Home,2,2125.81,Credit Card,Cancelled,TRUE
+SP-1239,Ahmet Kılıç,ahmet.kilic88@gmail.com,Adana,2026-03-10,Sandwich Press,Home,2,993.55,Bank Transfer,Shipped,TRUE
+SP-1240,Ahmet Öztürk,ahmet.ozturk26@,Bursa,2026-09-08,Wireless Headphones,Electronics,5,1144.08,Credit Card,Delivered,FALSE
+SP-1241,Can Kaya,can.kaya69@yahoo.com,Istanbul,2026-09-22,Python Textbook,Books,4,289.66,Credit Card,Cancelled,TRUE
+SP-1242,Deniz Doğan,deniz.dogan24@hotmail.com,Izmir,2026-04-02,Phone Case,Accessories,NA,148.08,Credit Card,Delivered,TRUE
+SP-1243,Deniz Kaya,deniz.kaya50@hotmail.com,Bursa,2026-03-29,Power Bank 10000mAh,Electronics,1,345.67,Bank Transfer,Delivered,TRUE
+SP-1244,Ali Arslan,ali.arslan80outlook.com,Bursa,2026-10-06,Yoga Mat,Sports,NA,337.94,Credit Card,Shipped,FALSE
+SP-1245,Fatma Doğan,fatma.dogan19@gmail.com,Istanbul,2026-01-17,Yoga Mat,Sports,2,335.93,Bank Transfer,Delivered,TRUE
+SP-1246,Selin Kılıç,selin.kilic5@gmail.com,Izmir,2026-07-14,Sandwich Press,Home,1,1566.04,Cash on Delivery,Shipped,TRUE
+SP-1247,Can Öztürk,can.ozturk81@gmail.com,Adana,2026-05-28,Coffee Machine,Home,NA,1382.64,Credit Card,Returned,TRUE
+SP-1249,Ali Çelik,ali.celik51@gmail.com,Ankara,2026-06-23,Coffee Machine,Home,NA,2164.99,Cash on Delivery,Delivered,TRUE
+SP-1250,Elif Öztürk,elif.ozturk69@gmail.con,Adana,2026-07-01,Wireless Headphones,Electronics,1,1076.33,Cash on Delivery,NA,FALSE
+SP-1251,Mehmet Kılıç,mehmet.kilic5@outlook.com,Bursa,2026-07-10,Power Bank 10000mAh,Electronics,3,645.84,Credit Card,Delivered,TRUE
+SP-1252,Elif Doğan,elif.dogan62@outlook.com,Ankara,2026-02-20,Wireless Headphones,Electronics,4,1049.27,Credit Card,Delivered,TRUE
+SP-1253,Ahmet Çelik,ahmet.celik6@gmail.com,Adana,2026-01-12,Wireless Headphones,Electronics,NA,965.29,Credit Card,Cancelled,TRUE
+SP-1254,Burak Kaya,burak.kaya14@hotmail.com,Antalya,2026-03-14,Yoga Mat,Sports,1,194.8,Credit Card,Cancelled,TRUE
+SP-1255,Elif Yılmaz,elif.yilmaz76@yahoo.com,Izmir,2026-04-12,Power Bank 10000mAh,Electronics,1,453.44,Credit Card,NA,TRUE
+SP-1256,Ayşe Arslan,ayse.arslan29@hotmail.com,Antalya,2026-07-06,Yoga Mat,Sports,2,355.34,Credit Card,Returned,TRUE
+SP-1257,Zeynep Arslan,zeynep.arslan66@gmail.com,Adana,2026-06-16,Python Textbook,Books,1,382.98,Bank Transfer,Shipped,TRUE
+SP-1258,Can Demir,can.demir56@outlook.com,Ankara,2026-02-09,Python Textbook,Books,1,272.12,Credit Card,Shipped,TRUE
+SP-1259,Ali Öztürk,ali.ozturk42@yahoo.com,Istanbul,2026-03-13,Power Bank 10000mAh,Electronics,2,539.3,Cash on Delivery,Delivered,TRUE
+SP-1260,Selin Kılıç,selin.kilic87@outlook.com,Bursa,2026-06-26,Python Textbook,Books,2,NA,Credit Card,Delivered,TRUE
+SP-1261,Ahmet Doğan,ahmet.dogan76@yahoo.com,Adana,2026-07-15,Dumbbell Set,Sports,NA,476.79,Credit Card,Shipped,TRUE
+SP-1262,Mehmet Yılmaz,NA,Konya,2026-08-22,Power Bank 10000mAh,Electronics,1,559.36,Cash on Delivery,Shipped,FALSE
+SP-1263,Zeynep Şahin,zeynep.sahin92@outlook.com,Antalya,2026-01-18,Phone Case,Accessories,1,140.71,Bank Transfer,Shipped,TRUE
+SP-1264,Elif Doğan,elif.dogan85@gmail.com,Antalya,2026-06-09,Power Bank 10000mAh,Electronics,2,509.34,Cash on Delivery,Shipped,TRUE
+SP-1265,NA,emre.celik73@,Bursa,2026-10-21,Yoga Mat,Sports,2,200.25,Bank Transfer,Delivered,FALSE
+SP-1266,Ali Demir,ali.demir76@hotmail.com,Izmir,NA,Sandwich Press,Home,2,1009.07,Credit Card,Delivered,TRUE
+SP-1267,Merve Arslan,merve.arslan27@,Izmir,2026-03-01,Novel,Books,1,170.15,Bank Transfer,Cancelled,FALSE
+SP-1268,Mehmet Doğan,NA,Antalya,2026-08-10,Novel,Books,4,71.54,Bank Transfer,Delivered,FALSE
+SP-1270,Selin Kaya,selin.kaya83@hotmail.com,Adana,2026-05-31,Power Bank 10000mAh,Electronics,2,334.55,Cash on Delivery,Cancelled,TRUE
+SP-1271,Ali Demir,ALI.DEMIR34@OUTLOOK.COM,Istanbul,2026-04-13,Power Bank 10000mAh,Electronics,1,410.91,Credit Card,Shipped,TRUE
+SP-1358,Fatma Kılıç,fatma.kilic34@yahoo.com,Adana,2026-06-24,Coffee Machine,Home,1,NA,Credit Card,Delivered,TRUE
+NA,Deniz Çelik,DENIZ.CELIK3@YAHOO.COM,Adana,2026-01-20,Power Bank 10000mAh,Electronics,1,313.94,Credit Card,Delivered,TRUE
+SP-1273,Mustafa Öztürk,mustafa.ozturk62@gmail.com,Izmir,2026-06-05,Power Bank 10000mAh,Electronics,1,516.05,Bank Transfer,Returned,TRUE
+SP-1274,NA,burak.sahin50@gmail.com,Izmir,2026-08-13,Phone Case,Accessories,5,165.35,Bank Transfer,Cancelled,TRUE
+SP-1275,Elif Doğan,elif.dogan93@gmail.com,Ankara,2026-09-25,Python Textbook,Books,1,411.98,Credit Card,Cancelled,TRUE
+SP-1276,Elif Kılıç,elif.kilic40@gmail.com,Ankara,2026-02-02,Wireless Headphones,Electronics,1,632.01,Cash on Delivery,Cancelled,TRUE
+SP-1277,Zeynep Kaya,zeynep.kaya6@hotmail.com,Istanbul,2026-08-01,Sandwich Press,Home,1,1300.47,Cash on Delivery,Delivered,TRUE
+SP-1278,Emre Demir,emre.demir76@outlook.com,Konya,2026-09-01,Wireless Headphones,Electronics,2,1109.72,Credit Card,Shipped,TRUE
+SP-1279,NA,selin.demir54@gmail.com,Ankara,2026-09-29,Python Textbook,Books,1,326.89,Bank Transfer,NA,TRUE
+SP-1280,Ali Yılmaz,ALI.YILMAZ64@HOTMAIL.COM,Istanbul,2026-07-06,Laptop Bag,Accessories,1,311.97,Credit Card,Shipped,TRUE
+SP-1281,Mehmet Yılmaz,mehmet.yilmaz75@outlook.com,Adana,2026-06-16,Python Textbook,Books,1,303.58,Credit Card,Cancelled,TRUE
+SP-1282,Ahmet Öztürk,ahmet.ozturk59@hotmail.com,Izmir,2026-03-07,Phone Case,Accessories,2,101.07,Bank Transfer,Shipped,TRUE
+SP-1283,Selin Demir,selin.demir53@yahoo.com,Ankara,2026-08-25,Sandwich Press,Home,2,NA,Credit Card,Cancelled,TRUE
+SP-1284,Mustafa Yılmaz,mustafa.yilmaz51@yahoo.com,Adana,2026-08-20,Wireless Headphones,Electronics,2,1193.46,Credit Card,Shipped,TRUE
+SP-1285,Ahmet Arslan,ahmet.arslan59@yahoo.com,Konya,2026-04-05,Yoga Mat,Sports,1,198.54,Credit Card,Delivered,TRUE
+SP-1286,Ali Öztürk,ali.ozturk88@gmail.com,Izmir,2026-01-29,Yoga Mat,Sports,2,359.42,Cash on Delivery,Shipped,TRUE
+SP-1287,Mehmet Doğan,mehmet.dogan70@gmail.com,Adana,2026-10-25,Power Bank 10000mAh,Electronics,NA,524.3,Cash on Delivery,Returned,TRUE
+SP-1288,Ali Yılmaz,ali.yilmaz61@outlook.com,Izmir,2026-02-03,Power Bank 10000mAh,Electronics,1,449.13,Credit Card,Delivered,TRUE
+SP-1463,NA,okan.sahin51@gmail.com,Konya,2026-03-26,Yoga Mat,Sports,2,201.89,Credit Card,Shipped,TRUE
+SP-1289,Ali Kaya,ali.kaya38@yahoo.com,Antalya,2026-08-31,Phone Case,Accessories,4,154.3,Cash on Delivery,Delivered,TRUE
+SP-1290,Mustafa Kılıç,mustafa.kilic68@yahoo.com,Antalya,2026-06-06,Dumbbell Set,Sports,3,859.03,Credit Card,Delivered,TRUE
+SP-1291,Selin Demir,SELIN.DEMIR86@HOTMAIL.COM,Istanbul,2026-06-12,Coffee Machine,Home,5,1556.07,Cash on Delivery,Delivered,TRUE
+SP-1334,Ayşe Arslan,ayse.arslan91@outlook.com,Adana,2026-08-19,Phone Case,Accessories,NA,209.37,Bank Transfer,Delivered,TRUE
+SP-1292,Elif Doğan,ELIF.DOGAN59@OUTLOOK.COM,Adana,2026-09-17,Phone Case,Accessories,3,NA,Cash on Delivery,Delivered,TRUE
+SP-1293,NA,deniz.kaya52@hotmail.com,Istanbul,2026-04-10,Python Textbook,Books,1,396.04,Credit Card,Delivered,TRUE
+SP-1294,Can Öztürk,can.ozturk86@outlook.com,Adana,2026-07-09,Laptop Bag,Accessories,2,519.76,Credit Card,NA,TRUE
+SP-1295,Deniz Öztürk,deniz.ozturk54@hotmail.com,Antalya,2026-04-17,Python Textbook,Books,3,249.27,Bank Transfer,NA,TRUE
+SP-1296,Mustafa Demir,mustafa.demir49@outlook.com,Istanbul,2026-06-04,Coffee Machine,Home,2,1962.88,Credit Card,Delivered,TRUE
+SP-1297,Ayşe Çelik,ayse.celik98@outlook.com,Istanbul,2026-07-05,Novel,Books,4,93.32,Credit Card,Shipped,TRUE
+SP-1298,Merve Çelik,merve.celik46@,Izmir,2026-07-02,Phone Case,Accessories,1,170.51,Cash on Delivery,Delivered,FALSE
+SP-1299,Merve Aydın,merve.aydin46hotmail.com,Antalya,2026-09-06,Yoga Mat,Sports,2,231.44,Credit Card,Cancelled,FALSE
+SP-1314,Okan Kılıç,okan.kilic88@outlook.com,Bursa,2026-02-02,Wireless Headphones,Electronics,1,841.7,Bank Transfer,Delivered,TRUE
+SP-1300,Mustafa Arslan,mustafa.arslan47@hotmail.com,Antalya,2026-06-25,Power Bank 10000mAh,Electronics,3,346.63,Bank Transfer,Cancelled,TRUE
+SP-1301,Ali Demir,ali.demir10@gmail.com,Konya,2026-04-11,Laptop Bag,Accessories,1,321.62,Credit Card,Cancelled,TRUE
+SP-1302,Okan Kılıç,okan.kilic19@outlook.com,Izmir,2026-09-14,Laptop Bag,Accessories,1,573.18,Bank Transfer,Delivered,TRUE
+SP-1303,Mehmet Doğan,mehmet.dogan91@yahoo.com,Antalya,2026-02-24,Wireless Headphones,Electronics,1,1180.18,Credit Card,Shipped,TRUE
+SP-1304,Ayşe Doğan,ayse.dogan11@outlook.com,Bursa,2026-06-09,Phone Case,Accessories,1,NA,Credit Card,Shipped,TRUE
+SP-1305,Burak Aydın,NA,Bursa,2026-02-22,Phone Case,Accessories,2,62.43,Cash on Delivery,Cancelled,FALSE
+SP-1306,Ayşe Şahin,ayse.sahin35@yahoo.com,Adana,2026-07-27,Novel,Books,1,164.28,Credit Card,Delivered,TRUE
+SP-1307,Ahmet Kaya,AHMET.KAYA87@OUTLOOK.COM,Antalya,2026-02-09,Wireless Headphones,Electronics,2,1072.73,Cash on Delivery,Cancelled,TRUE
+SP-1308,Emre Doğan,emre.dogan16@yahoo.com,Konya,2026-08-24,Coffee Machine,Home,3,940.64,Cash on Delivery,Delivered,TRUE
+SP-1309,Elif Kaya,elif.kaya61@hotmail.com,Bursa,2026-07-13,Sandwich Press,Home,2,1442.53,Credit Card,Delivered,TRUE
+SP-1310,Emre Aydın,emre.aydin85@hotmail.com,Adana,2026-02-13,Novel,Books,1,82.66,Credit Card,Returned,TRUE
+SP-1311,Burak Öztürk,burak.ozturk41@yahoo.com,Izmir,2026-09-08,Sandwich Press,Home,3,1266.24,Cash on Delivery,Returned,TRUE
+SP-1312,Fatma Arslan,fatma.arslan74@yahoo.com,Antalya,2026-02-17,Power Bank 10000mAh,Electronics,2,636.15,Bank Transfer,Shipped,TRUE
+SP-1313,Can Çelik,can.celik66@yahoo.com,Antalya,2026-01-10,Novel,Books,1,156.25,Cash on Delivery,Shipped,TRUE
+SP-1315,Ayşe Demir,ayse.demir56@yahoo.com,Istanbul,2026-05-20,Laptop Bag,Accessories,3,265.24,Credit Card,Delivered,TRUE
+SP-1316,Zeynep Kılıç,zeynep.kilic85@gmail.com,Konya,2026-03-13,Yoga Mat,Sports,4,410.15,Credit Card,Cancelled,TRUE
+SP-1317,Emre Aydın,EMRE.AYDIN55@HOTMAIL.COM,Ankara,2026-05-21,Dumbbell Set,Sports,2,982.63,Bank Transfer,Returned,TRUE
+SP-1318,Ali Demir,ali.demir78@gmail.com,Adana,2026-01-28,Dumbbell Set,Sports,1,732.66,Credit Card,Cancelled,TRUE
+SP-1319,Can Şahin,NA,Konya,2026-06-02,Python Textbook,Books,4,273.23,Credit Card,Shipped,FALSE
+SP-1320,Elif Öztürk,elif.ozturk90@outlook.com,Izmir,2026-10-08,Dumbbell Set,Sports,4,902.17,Credit Card,Delivered,TRUE
+SP-1321,Mustafa Şahin,mustafa.sahin99@hotmail.com,Adana,2026-06-13,Yoga Mat,Sports,1,244.12,Credit Card,Returned,TRUE
+SP-1322,Mustafa Öztürk,mustafa.ozturk81@hotmail.com,Bursa,2026-03-28,Sandwich Press,Home,4,946.94,Cash on Delivery,NA,TRUE
+SP-1323,Emre Arslan,emre.arslan35@outlook.com,Bursa,2026-04-16,Python Textbook,Books,2,208.44,Bank Transfer,Shipped,TRUE
+SP-1324,Ali Şahin,ali.sahin11@gmail.com,Konya,2026-07-23,Sandwich Press,Home,1,1196.07,Cash on Delivery,Cancelled,TRUE
+SP-1325,Okan Şahin,okan.sahin77gmail.com,Antalya,2026-06-04,Python Textbook,Books,5,397.97,Cash on Delivery,Delivered,FALSE
+SP-1326,Okan Arslan,okan.arslan41@gmail.com,Bursa,2026-05-24,Phone Case,Accessories,2,77.03,Credit Card,Cancelled,TRUE
+SP-1327,Emre Demir,emre.demir20@gmail.com,Istanbul,2026-03-25,Coffee Machine,Home,2,2861.98,Credit Card,Delivered,TRUE
+SP-1328,Elif Arslan,elif.arslan37@hotmail.com,Adana,2026-05-20,Power Bank 10000mAh,Electronics,NA,638.34,Cash on Delivery,NA,TRUE
+SP-1329,Okan Kaya,okan.kaya88@gmail.com,Antalya,2026-02-24,Laptop Bag,Accessories,2,672.54,Credit Card,Shipped,TRUE
+SP-1330,Zeynep Yılmaz,zeynep.yilmaz73@hotmail.com,Istanbul,2026-05-25,Sandwich Press,Home,1,1745.99,Cash on Delivery,Delivered,TRUE
+SP-1331,Ayşe Yılmaz,NA,Bursa,2026-06-08,Laptop Bag,Accessories,3,NA,Credit Card,Returned,FALSE
+SP-1332,Ali Kılıç,NA,Antalya,2026-08-26,Sandwich Press,Home,3,1165.38,Credit Card,Delivered,FALSE
+SP-1333,Ali Demir,ali.demir73@gmail.com,Istanbul,2026-09-19,Phone Case,Accessories,1,190.02,Credit Card,Cancelled,TRUE
+SP-1335,Merve Kaya,merve.kaya62@yahoo.com,Konya,2026-09-07,Novel,Books,NA,139.47,Credit Card,Cancelled,TRUE
+SP-1336,Merve Yılmaz,NA,Konya,2026-08-31,Laptop Bag,Accessories,1,722.46,Bank Transfer,Shipped,FALSE
+SP-1337,Fatma Çelik,fatma.celik92@yahoo.com,Konya,2026-10-24,Sandwich Press,Home,1,1612.4,Credit Card,Shipped,TRUE
+SP-1338,Fatma Yılmaz,fatma.yilmaz83@yahoo.com,Istanbul,2026-06-27,Coffee Machine,Home,2,943.75,Cash on Delivery,Shipped,TRUE
+SP-1339,Okan Kılıç,okan.kilic87@outlook.com,Konya,2026-03-24,Python Textbook,Books,1,211.48,Credit Card,Delivered,TRUE
+SP-1340,Emre Öztürk,emre.ozturk34@outlook.com,Ankara,2026-09-15,Python Textbook,Books,NA,252.88,Cash on Delivery,Cancelled,TRUE
+SP-1341,Emre Yılmaz,emre.yilmaz86@gmail.com,Bursa,2026-02-26,Coffee Machine,Home,1,1515.23,Credit Card,Delivered,TRUE
+SP-1342,Merve Şahin,MERVE.SAHIN94@GMAIL.COM,Izmir,2026-03-12,Dumbbell Set,Sports,1,509.92,Credit Card,Cancelled,TRUE
+SP-1343,Ali Aydın,NA,Bursa,2026-07-29,Novel,Books,2,116.88,Credit Card,Delivered,FALSE
+SP-1344,Ayşe Aydın,ayse.aydin5@hotmail.com,Istanbul,2026-09-24,Dumbbell Set,Sports,3,NA,Credit Card,Cancelled,TRUE
+SP-1345,Merve Çelik,merve.celik70@yahoo.com,Konya,2026-07-27,Coffee Machine,Home,1,2303.92,Bank Transfer,Shipped,TRUE
+SP-1346,Fatma Kaya,fatma.kaya4@outlook.com,Konya,2026-08-05,Coffee Machine,Home,2,2169.11,Credit Card,Returned,TRUE
+SP-1347,Elif Çelik,elif.celik75@hotmail.com,Izmir,2026-10-21,Sandwich Press,Home,1,1510.54,Cash on Delivery,Returned,TRUE
+SP-1349,Deniz Öztürk,deniz.ozturk91@gmail.com,Bursa,2026-03-22,Phone Case,Accessories,1,87.43,Credit Card,Shipped,TRUE
+SP-1350,Can Demir,can.demir19@hotmail.com,Bursa,2026-06-06,Power Bank 10000mAh,Electronics,5,448.59,Credit Card,Delivered,TRUE
+SP-1351,Selin Çelik,selin.celik78@hotmail.com,Antalya,2026-08-19,Sandwich Press,Home,1,1197.61,Credit Card,Shipped,TRUE
+SP-1352,Burak Arslan,burak.arslan99@outlook.com,Istanbul,2026-02-13,Yoga Mat,Sports,3,343.77,Credit Card,NA,TRUE
+SP-1353,Ayşe Doğan,NA,Antalya,2026-07-25,Phone Case,Accessories,1,242.85,Cash on Delivery,Delivered,FALSE
+SP-1354,Ali Kaya,ALI.KAYA99@GMAIL.COM,Bursa,2026-01-31,Power Bank 10000mAh,Electronics,2,691.91,Cash on Delivery,Shipped,TRUE
+SP-1355,Ali Öztürk,ali.ozturk66@yahoo.com,Izmir,2026-08-26,Power Bank 10000mAh,Electronics,1,NA,Credit Card,Cancelled,TRUE
+SP-1356,Fatma Doğan,fatma.dogan27@hotmail.com,Ankara,2026-10-03,Phone Case,Accessories,NA,NA,Credit Card,Shipped,TRUE
+SP-1357,Ahmet Arslan,ahmet.arslan81@hotmail.com,Antalya,2026-03-24,Yoga Mat,Sports,3,NA,Cash on Delivery,Delivered,TRUE
+SP-1359,Mustafa Doğan,mustafa.dogan10@gmail.com,Konya,2026-03-05,Python Textbook,Books,2,NA,Credit Card,Delivered,TRUE
+SP-1360,Ahmet Şahin,ahmet.sahin79@outlook.com,Ankara,2026-09-10,Wireless Headphones,Electronics,2,1018.82,Cash on Delivery,Cancelled,TRUE
+SP-1361,Ayşe Çelik,ayse.celik87@,Ankara,2026-03-07,Sandwich Press,Home,1,1250.36,Credit Card,Delivered,FALSE
+SP-1362,Ahmet Öztürk,ahmet.ozturk16@yahoo.com,Antalya,2026-04-25,Wireless Headphones,Electronics,1,1090.39,Bank Transfer,Returned,TRUE
+SP-1363,Deniz Öztürk,deniz.ozturk81gmail.com,Bursa,2026-06-21,Power Bank 10000mAh,Electronics,1,666.8,Bank Transfer,NA,FALSE
+SP-1364,Ayşe Kılıç,ayse.kilic8@gmail.com,Konya,2026-03-07,Sandwich Press,Home,1,1182.38,Credit Card,Shipped,TRUE
+SP-1365,Ali Öztürk,ali.ozturk85@gmail.com,Bursa,2026-02-21,Novel,Books,3,82.46,Bank Transfer,Delivered,TRUE
+SP-1366,Okan Kılıç,okan.kilic57@hotmail.com,Konya,2026-03-07,Phone Case,Accessories,1,181.1,Bank Transfer,Delivered,TRUE
+SP-1367,Zeynep Yılmaz,zeynep.yilmaz72@gmail.com,Ankara,2026-04-14,Coffee Machine,Home,NA,2248.81,Cash on Delivery,Shipped,TRUE
+SP-1419,Mehmet Kaya,mehmet.kaya49@hotmail.com,Istanbul,2026-05-08,Dumbbell Set,Sports,2,987.59,Cash on Delivery,Shipped,TRUE
+SP-1368,Selin Çelik,selin.celik64@hotmail.com,Adana,2026-04-28,Novel,Books,1,112.72,Credit Card,Returned,TRUE
+SP-1369,Zeynep Yılmaz,zeynep.yilmaz81outlook.com,Istanbul,2026-05-26,Power Bank 10000mAh,Electronics,2,443.15,Credit Card,Delivered,FALSE
+SP-1370,Ahmet Demir,ahmet.demir59@hotmail.com,Izmir,2026-09-27,Novel,Books,4,NA,Bank Transfer,Delivered,TRUE
+SP-1371,Fatma Doğan,fatma.dogan6@hotmail.com,Izmir,2026-06-17,Novel,Books,1,160.27,Credit Card,NA,TRUE
+SP-1372,Emre Kılıç,emre.kilic48@yahoo.com,Ankara,2026-07-11,Power Bank 10000mAh,Electronics,1,366.97,Bank Transfer,Shipped,TRUE
+SP-1373,Elif Şahin,elif.sahin48@outlook.com,Ankara,2026-06-01,Novel,Books,1,98.42,Cash on Delivery,Returned,TRUE
+SP-1374,Emre Arslan,emre.arslan10@outlook.com,Izmir,2026-09-20,Dumbbell Set,Sports,1,591.11,Bank Transfer,Cancelled,TRUE
+SP-1375,Zeynep Şahin,zeynep.sahin25@hotmail.com,Konya,2026-10-06,Dumbbell Set,Sports,2,575.02,Credit Card,Returned,TRUE
+SP-1376,Elif Doğan,elif.dogan30@yahoo.com,Bursa,2026-02-13,Phone Case,Accessories,1,224.44,Credit Card,Shipped,TRUE
+SP-1377,Selin Demir,selin.demir44@hotmail.com,Adana,NA,Yoga Mat,Sports,1,433.01,Cash on Delivery,Delivered,TRUE
+SP-1378,Mustafa Şahin,NA,Istanbul,2026-04-01,Novel,Books,1,78.28,Credit Card,Shipped,FALSE
+SP-1379,Elif Yılmaz,NA,Bursa,2026-02-05,Dumbbell Set,Sports,1,NA,Bank Transfer,Shipped,FALSE
+SP-1380,Can Arslan,can.arslan78@hotmail.com,Antalya,2026-08-24,Yoga Mat,Sports,5,210.51,Bank Transfer,Shipped,TRUE
+SP-1381,Mustafa Kılıç,mustafa.kilic50@hotmail.com,Istanbul,2026-01-23,Phone Case,Accessories,1,NA,Credit Card,Delivered,TRUE
+SP-1383,Mustafa Yılmaz,mustafa.yilmaz60@yahoo.com,Istanbul,2026-05-05,Wireless Headphones,Electronics,NA,637.95,Credit Card,Delivered,TRUE
+SP-1384,Ali Kaya,ali.kaya35@hotmail.com,Ankara,2026-01-18,Coffee Machine,Home,1,2605.33,Credit Card,Delivered,TRUE
+SP-1386,Zeynep Doğan,NA,Izmir,2026-07-25,Laptop Bag,Accessories,4,593.57,Cash on Delivery,Cancelled,FALSE
+SP-1458,Mustafa Aydın,mustafa.aydin16@yahoo.com,Adana,2026-10-11,Coffee Machine,Home,1,1264.42,Credit Card,Delivered,TRUE
+SP-1387,Ahmet Kaya,ahmet.kaya92@hotmail.com,Istanbul,2026-07-18,Laptop Bag,Accessories,3,476.1,Credit Card,Returned,TRUE
+SP-1388,Mustafa Doğan,mustafa.dogan16@outlook.com,Bursa,2026-02-10,Laptop Bag,Accessories,2,526.88,Credit Card,Delivered,TRUE
+SP-1390,Mehmet Arslan,NA,Ankara,2026-04-15,Wireless Headphones,Electronics,1,498.46,Bank Transfer,Cancelled,FALSE
+SP-1391,Ali Kılıç,ali.kilic47@yahoo.com,Bursa,2026-09-16,Python Textbook,Books,1,412.25,Credit Card,NA,TRUE
+SP-1392,Emre Çelik,emre.celik40@yahoo.com,Antalya,2026-02-06,Sandwich Press,Home,2,1290.92,Cash on Delivery,Returned,TRUE
+SP-1393,Deniz Aydın,deniz.aydin5@gmail.com,Antalya,2026-08-12,Novel,Books,2,133.64,Cash on Delivery,Shipped,TRUE
+SP-1394,Deniz Şahin,deniz.sahin4@hotmail.com,Bursa,2026-03-17,Laptop Bag,Accessories,4,NA,Credit Card,Shipped,TRUE
+SP-1395,Can Şahin,can.sahin69@yahoo.com,Adana,2026-02-15,Novel,Books,1,NA,Credit Card,Shipped,TRUE
+SP-1396,NA,AHMET.KAYA56@HOTMAIL.COM,Ankara,2026-04-12,Power Bank 10000mAh,Electronics,1,609.5,Bank Transfer,Cancelled,TRUE
+SP-1397,Ali Öztürk,ali.ozturk38@gmail.com,Izmir,2026-01-16,Python Textbook,Books,2,330.44,Credit Card,Delivered,TRUE
+SP-1398,Ayşe Şahin,ayse.sahin35@yahoo.com,Izmir,2026-06-22,Coffee Machine,Home,1,NA,Cash on Delivery,Shipped,TRUE
+SP-1399,Emre Kaya,emre.kaya18@gmail.com,Konya,2026-05-08,Wireless Headphones,Electronics,2,792.69,Cash on Delivery,Returned,TRUE
+SP-1400,Burak Arslan,burak.arslan55@yahoo.com,Konya,2026-02-21,Laptop Bag,Accessories,1,583.72,Credit Card,Delivered,TRUE
+SP-1401,Mehmet Arslan,NA,Adana,2026-06-17,Power Bank 10000mAh,Electronics,2,492.87,Credit Card,Shipped,FALSE
+SP-1402,Ayşe Aydın,ayse.aydin49@yahoo.com,Konya,2026-08-12,Laptop Bag,Accessories,3,NA,Credit Card,Delivered,TRUE
+SP-1403,Selin Aydın,selin.aydin8@hotmail.com,Bursa,2026-07-06,Phone Case,Accessories,5,222.13,Credit Card,Cancelled,TRUE
+SP-1404,Zeynep Demir,zeynep.demir19@gmail.com,Izmir,2026-03-05,Yoga Mat,Sports,1,401.16,Cash on Delivery,Cancelled,TRUE
+SP-1405,Mehmet Şahin,mehmet.sahin63@yahoo.com,Konya,2026-03-23,Laptop Bag,Accessories,1,635.22,Bank Transfer,Returned,TRUE
+SP-1407,Burak Demir,burak.demir13@outlook.com,Ankara,2026-03-02,Novel,Books,1,193.55,Cash on Delivery,NA,TRUE
+SP-1408,Elif Çelik,elif.celik86@gmail.com,Konya,2026-07-15,Sandwich Press,Home,2,1750.01,Credit Card,Shipped,TRUE
+SP-1409,Selin Kılıç,selin.kilic50@yahoo.com,Adana,2026-10-20,Sandwich Press,Home,NA,1227.45,Credit Card,Delivered,TRUE
+SP-1410,Ayşe Doğan,AYSE.DOGAN27@GMAIL.COM,Antalya,2026-01-03,Sandwich Press,Home,3,1292.88,Credit Card,Cancelled,TRUE
+SP-1411,Ayşe Kaya,ayse.kaya85@gmail.com,Istanbul,2026-09-23,Coffee Machine,Home,5,NA,Cash on Delivery,Shipped,TRUE
+SP-1412,Selin Doğan,selin.dogan25@hotmail.com,Konya,2026-03-10,Coffee Machine,Home,1,1382.63,Credit Card,Shipped,TRUE
+SP-1414,Mustafa Yılmaz,mustafa.yilmaz53@gmail.com,Istanbul,NA,Sandwich Press,Home,1,972.25,Credit Card,Delivered,TRUE
+SP-1415,Emre Kaya,emre.kaya13@outlook.com,Konya,2026-05-19,Phone Case,Accessories,4,160.03,Cash on Delivery,Shipped,TRUE
+SP-1416,Elif Kılıç,elif.kilic19@yahoo.com,Izmir,NA,Phone Case,Accessories,2,109.22,Bank Transfer,Delivered,TRUE
+SP-1417,Mustafa Doğan,mustafa.dogan41@gmail.com,Istanbul,2026-02-17,Laptop Bag,Accessories,3,417.85,Credit Card,Shipped,TRUE
+NA,Elif Arslan,elif.arslan2@hotmail.com,Adana,2026-08-06,Coffee Machine,Home,2,2475.78,Bank Transfer,Delivered,TRUE
+SP-1420,Fatma Çelik,fatma.celik63@gmail.com,Antalya,2026-06-02,Coffee Machine,Home,1,2799.17,Credit Card,Delivered,TRUE
+SP-1421,Mustafa Kaya,mustafa.kaya48@outlook.com,Ankara,2026-05-18,Python Textbook,Books,3,181.66,Bank Transfer,Shipped,TRUE
+SP-1422,Ayşe Şahin,ayse.sahin21@hotmail.com,Adana,2026-03-02,Yoga Mat,Sports,1,NA,Cash on Delivery,Returned,TRUE
+SP-1423,Mehmet Kaya,mehmet.kaya88@,Konya,2026-01-05,Power Bank 10000mAh,Electronics,1,617.09,Bank Transfer,Cancelled,FALSE
+SP-1424,Ali Kaya,ali.kaya91@gmail.com,Antalya,2026-04-07,Yoga Mat,Sports,1,NA,Credit Card,Delivered,TRUE
+SP-1425,Mustafa Yılmaz,mustafa.yilmaz90@hotmail.com,Bursa,2026-09-19,Sandwich Press,Home,3,919.61,Bank Transfer,Returned,TRUE
+SP-1426,Zeynep Yılmaz,zeynep.yilmaz61@outlook.com,Istanbul,2026-05-10,Phone Case,Accessories,1,67.77,Cash on Delivery,Delivered,TRUE
+SP-1428,Can Demir,can.demir98@outlook.com,Bursa,2026-03-02,Wireless Headphones,Electronics,1,545.87,Credit Card,Delivered,TRUE
+SP-1429,Ali Yılmaz,ALI.YILMAZ64@GMAIL.COM,Konya,2026-10-15,Sandwich Press,Home,5,766.87,Credit Card,Delivered,TRUE
+SP-1430,Can Doğan,can.dogan22hotmail.com,Ankara,NA,Yoga Mat,Sports,1,241.02,Credit Card,Delivered,FALSE
+SP-1449,Mehmet Kaya,mehmet.kaya60@gmail.com,Bursa,2026-08-27,Yoga Mat,Sports,2,262.75,Cash on Delivery,Shipped,TRUE
+SP-1431,Burak Aydın,burak.aydin34@hotmail.com,Antalya,2026-01-30,Sandwich Press,Home,1,1769.44,Credit Card,Cancelled,TRUE
+SP-1432,Deniz Öztürk,deniz.ozturk29@outlook.com,Antalya,2026-07-22,Yoga Mat,Sports,2,411.01,Credit Card,Shipped,TRUE
+SP-1433,Fatma Kılıç,fatma.kilic23@yahoo.com,Ankara,2026-02-06,Python Textbook,Books,1,406.41,Credit Card,Delivered,TRUE
+SP-1434,Ayşe Yılmaz,ayse.yilmaz77@gmail.com,Istanbul,2026-02-24,Wireless Headphones,Electronics,3,NA,Credit Card,Delivered,TRUE
+SP-1435,Ali Aydın,ali.aydin16@gmail.com,Istanbul,2026-02-22,Python Textbook,Books,1,217.08,Bank Transfer,Delivered,TRUE
+SP-1436,Fatma Öztürk,fatma.ozturk37@,Izmir,2026-02-13,Power Bank 10000mAh,Electronics,5,NA,Bank Transfer,Delivered,FALSE
+SP-1437,Selin Çelik,selin.celik34@gmail.com,Konya,2026-03-18,Dumbbell Set,Sports,1,1012.78,Bank Transfer,Shipped,TRUE
+SP-1438,Mehmet Kaya,mehmet.kaya55@yahoo.com,Bursa,2026-06-20,Dumbbell Set,Sports,1,1096.34,Cash on Delivery,Shipped,TRUE
+SP-1439,Can Kılıç,can.kilic61@hotmail.com,Istanbul,NA,Laptop Bag,Accessories,2,636.7,Bank Transfer,Delivered,TRUE
+SP-1440,Ahmet Demir,ahmet.demir55@,Istanbul,2026-02-07,Power Bank 10000mAh,Electronics,2,684.82,Cash on Delivery,Delivered,FALSE
+SP-1441,NA,mehmet.demir53@outlook.com,Adana,2026-05-27,Python Textbook,Books,2,358.45,Credit Card,Delivered,TRUE
+SP-1442,Can Çelik,can.celik12@yahoo.com,Ankara,2026-07-25,Sandwich Press,Home,2,1252.06,Cash on Delivery,Delivered,TRUE
+SP-1443,Merve Öztürk,merve.ozturk14@gmail.com,Konya,2026-01-15,Phone Case,Accessories,1,70.39,Credit Card,Cancelled,TRUE
+NA,Fatma Çelik,fatma.celik6@gmail.com,Izmir,2026-07-02,Power Bank 10000mAh,Electronics,2,690.67,Credit Card,Shipped,TRUE
+SP-1445,Zeynep Öztürk,zeynep.ozturk49@yahoo.com,Konya,2026-03-24,Coffee Machine,Home,3,1132.31,Credit Card,Cancelled,TRUE
+SP-1446,Can Doğan,can.dogan44@outlook.com,Konya,2026-01-21,Sandwich Press,Home,4,NA,Credit Card,Delivered,TRUE
+SP-1447,Emre Yılmaz,NA,Izmir,NA,Phone Case,Accessories,1,205.6,Credit Card,Shipped,FALSE
+SP-1448,NA,burak.demir53@hotmail.com,Antalya,2026-06-10,Power Bank 10000mAh,Electronics,1,688.67,Credit Card,Delivered,TRUE
+SP-1450,Selin Arslan,SELIN.ARSLAN20@YAHOO.COM,Ankara,2026-01-17,Laptop Bag,Accessories,1,636.26,Credit Card,Shipped,TRUE
+SP-1452,Zeynep Öztürk,zeynep.ozturk46@yahoo.com,Antalya,2026-04-12,Python Textbook,Books,2,294.12,Credit Card,Returned,TRUE
+SP-1453,Elif Aydın,elif.aydin58@hotmail.com,Adana,2026-02-19,Power Bank 10000mAh,Electronics,2,NA,Credit Card,Shipped,TRUE
+SP-1454,Zeynep Aydın,zeynep.aydin64@yahoo.com,Izmir,2026-10-05,Wireless Headphones,Electronics,1,676.46,Credit Card,Shipped,TRUE
+SP-1455,Can Öztürk,can.ozturk90@gmail.com,Konya,2026-02-15,Novel,Books,2,107.05,Credit Card,Delivered,TRUE
+SP-1456,Burak Çelik,burak.celik61@gmail.com,Konya,2026-07-31,Novel,Books,3,97.54,Bank Transfer,Returned,TRUE
+SP-1457,Ali Öztürk,ali.ozturk48@outlook.com,Antalya,2026-05-04,Laptop Bag,Accessories,NA,252.29,Credit Card,Delivered,TRUE
+SP-1459,Selin Öztürk,selin.ozturk46@hotmail.com,Ankara,2026-10-02,Wireless Headphones,Electronics,1,NA,Credit Card,Cancelled,TRUE
+SP-1460,Burak Kılıç,NA,Bursa,2026-04-17,Power Bank 10000mAh,Electronics,NA,344.37,Cash on Delivery,Delivered,FALSE
+SP-1461,Burak Arslan,NA,Izmir,2026-09-05,Phone Case,Accessories,1,94.16,Credit Card,Cancelled,FALSE
+SP-1462,Can Doğan,NA,Adana,2026-05-18,Phone Case,Accessories,1,101.1,Cash on Delivery,Cancelled,FALSE
+SP-1464,Selin Öztürk,selin.ozturk58@hotmail.com,Antalya,2026-07-29,Novel,Books,1,95.96,Cash on Delivery,Shipped,TRUE
+SP-1465,Zeynep Demir,zeynep.demir73@outlook.com,Antalya,2026-05-26,Dumbbell Set,Sports,3,485.61,Cash on Delivery,Delivered,TRUE
+SP-1466,Fatma Şahin,FATMA.SAHIN16@YAHOO.COM,Izmir,2026-05-02,Wireless Headphones,Electronics,1,1052.04,Cash on Delivery,Delivered,TRUE
+SP-1467,Ahmet Doğan,ahmet.dogan54@outlook.com,Konya,2026-02-10,Coffee Machine,Home,NA,NA,Credit Card,Shipped,TRUE
+SP-1468,Merve Aydın,merve.aydin42@yahoo.com,Istanbul,2026-07-08,Sandwich Press,Home,1,813.02,Credit Card,Delivered,TRUE
+SP-1469,Ali Kaya,ali.kaya22@hotmail.com,Istanbul,2026-03-17,Yoga Mat,Sports,2,248.8,Credit Card,Shipped,TRUE
+SP-1470,Burak Arslan,burak.arslan38@gmail.com,Konya,2026-04-16,Yoga Mat,Sports,2,246.57,Cash on Delivery,Cancelled,TRUE
+SP-1472,Ayşe Çelik,ayse.celik19@yahoo.com,Adana,2026-01-09,Novel,Books,1,NA,Credit Card,Shipped,TRUE
+SP-1473,Zeynep Öztürk,NA,Adana,2026-08-05,Laptop Bag,Accessories,2,332.84,Bank Transfer,Shipped,FALSE
+SP-1474,Ayşe Şahin,ayse.sahin13@outlook.com,Antalya,2026-07-27,Power Bank 10000mAh,Electronics,1,321.26,Bank Transfer,Shipped,TRUE
+SP-1475,Deniz Kılıç,deniz.kilic62@outlook.com,Adana,2026-06-11,Yoga Mat,Sports,1,370.16,Credit Card,Delivered,TRUE
+SP-1476,Ali Kaya,ali.kaya75@gmail.com,Ankara,2026-01-24,Phone Case,Accessories,3,189.05,Cash on Delivery,Delivered,TRUE
+SP-1477,Elif Arslan,elif.arslan2@outlook.com,Izmir,2026-09-05,Dumbbell Set,Sports,1,1092.86,Credit Card,Shipped,TRUE
+SP-1478,Ahmet Şahin,ahmet.sahin25@yahoo.com,Izmir,2026-10-06,Sandwich Press,Home,5,1515.11,Cash on Delivery,Cancelled,TRUE
+SP-1479,Ali Çelik,ali.celik56@yahoo.com,Konya,2026-05-28,Laptop Bag,Accessories,2,272.6,Credit Card,Delivered,TRUE
+NA,Ali Arslan,ali.arslan76@,Izmir,2026-06-30,Yoga Mat,Sports,1,169.38,Credit Card,Returned,FALSE
+SP-1481,Ayşe Çelik,ayse.celik29@gmail.com,Izmir,2026-07-17,Phone Case,Accessories,1,249.22,Cash on Delivery,Cancelled,TRUE
+SP-1482,Emre Kılıç,NA,Antalya,2026-08-25,Phone Case,Accessories,NA,189.83,Cash on Delivery,Delivered,FALSE
+SP-1483,Elif Aydın,NA,Ankara,2026-06-04,Novel,Books,5,130.65,Cash on Delivery,Cancelled,FALSE
+SP-1484,Burak Yılmaz,burak.yilmaz8@outlook.com,Adana,2026-02-19,Python Textbook,Books,4,373.8,Credit Card,Delivered,TRUE
+SP-1485,Deniz Şahin,deniz.sahin87@hotmail.com,Izmir,2026-01-04,Coffee Machine,Home,2,1231.55,Bank Transfer,Delivered,TRUE
+SP-1486,Fatma Kaya,fatma.kaya39@yahoo.com,Ankara,2026-10-07,Python Textbook,Books,2,185.92,Bank Transfer,Delivered,TRUE
+SP-1487,Mehmet Doğan,mehmet.dogan76@yahoo.com,Izmir,2026-02-24,Coffee Machine,Home,1,1360.81,Credit Card,Delivered,TRUE
+SP-1488,Burak Kılıç,burak.kilic93@yahoo.com,Ankara,2026-09-15,Python Textbook,Books,4,190.23,Bank Transfer,Returned,TRUE
+SP-1489,Emre Çelik,emre.celik78@hotmail.com,Antalya,2026-09-27,Novel,Books,3,78.87,Credit Card,Shipped,TRUE
+SP-1490,Fatma Kaya,NA,Ankara,2026-07-16,Power Bank 10000mAh,Electronics,2,499.77,Cash on Delivery,Delivered,FALSE
+SP-1491,Selin Yılmaz,selin.yilmaz74@hotmail.con,Bursa,2026-05-27,Phone Case,Accessories,2,121.02,Bank Transfer,Delivered,FALSE
+SP-1492,Ahmet Demir,ahmet.demir24@yahoo.con,Ankara,2026-08-31,Wireless Headphones,Electronics,1,719.67,Credit Card,Delivered,FALSE
+SP-1493,Selin Kaya,selin.kaya77outlook.com,Konya,2026-05-09,Phone Case,Accessories,NA,208.65,Bank Transfer,Cancelled,FALSE
+SP-1494,Mustafa Kılıç,mustafa.kilic34gmail.com,Bursa,2026-06-21,Wireless Headphones,Electronics,4,859.46,Credit Card,Returned,FALSE
+SP-1495,Zeynep Kaya,zeynep.kaya17@outlook.com,Istanbul,2026-09-17,Novel,Books,NA,147.76,Bank Transfer,Cancelled,TRUE
+SP-1496,Can Kılıç,can.kilic99@yahoo.com,Bursa,2026-10-09,Novel,Books,2,NA,Bank Transfer,Returned,TRUE
+SP-1497,Fatma Kaya,fatma.kaya69@gmail.com,Istanbul,2026-05-08,Sandwich Press,Home,1,711.05,Bank Transfer,Delivered,TRUE
+SP-1498,Ali Demir,ali.demir70@hotmail.com,Adana,2026-04-23,Sandwich Press,Home,2,1137.6,Credit Card,Cancelled,TRUE
+SP-1499,Ahmet Aydın,ahmet.aydin18@hotmail.com,Antalya,2026-07-10,Novel,Books,2,161.72,Credit Card,Shipped,TRUE
+SP-1500,Ali Çelik,ali.celik79@yahoo.com,Konya,2026-08-16,Sandwich Press,Home,NA,1122.59,Credit Card,Cancelled,TRUE
