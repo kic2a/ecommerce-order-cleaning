@@ -65,17 +65,17 @@ df <- df |> mutate(
                       "iade"          ~ "Returned",
                       "kargoda"       ~ "Shipped"),
 
-  product = case_match(product,
-                       "Kahve Makinesi"       ~ "Coffee Machine",
-                       "Tost Makinesi"        ~ "Sandwich Press",
-                       "Powerbank 10000mah"   ~ "Power Bank 10000mAh",
-                       "Kablosuz Kulaklık"    ~ "Wireless Headphones",
-                       "Telefon Kılıfı"       ~ "Phone Case",
-                       "Laptop Çantası"       ~ "Laptop Bag",
-                       "Yoga Matı"            ~ "Yoga Mat",
-                       "Dumbell Seti"         ~ "Dumbbell Set",
-                       "Roman Kitap"          ~ "Novel",
-                       "Python Eğitim Kitabı" ~ "Python Textbook",
+  product = case_match(normalize_key(product),
+                       "kahve makinesi"       ~ "Coffee Machine",
+                       "tost makinesi"        ~ "Sandwich Press",
+                       "powerbank 10000mah"   ~ "Power Bank 10000mAh",
+                       "kablosuz kulaklik"    ~ "Wireless Headphones",
+                       "telefon kilifi"       ~ "Phone Case",
+                       "laptop cantasi"       ~ "Laptop Bag",
+                       "yoga mati"            ~ "Yoga Mat",
+                       "dumbell seti"         ~ "Dumbbell Set",
+                       "roman kitap"          ~ "Novel",
+                       "python egitim kitabi" ~ "Python Textbook",
                        .default = product)
 )
 
